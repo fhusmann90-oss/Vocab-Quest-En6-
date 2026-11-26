@@ -186,6 +186,58 @@ code{background:#f3eee5;padding:1px 6px;border-radius:6px;font-size:15px}
 .cutline{display:none}
 
 
+
+/* ===== Paket 1: XP, Überspringen, Abzeichen ===== */
+.skipbtn{display:block;margin:14px auto 0;background:none;border:0;color:var(--muted,#667);text-decoration:underline;font:inherit;font-size:15px;cursor:pointer;padding:8px 12px;min-height:44px}
+.gtoast{position:fixed;left:50%;top:18px;transform:translateX(-50%);background:#1d2433;color:#fff;padding:12px 18px;border-radius:14px;font-weight:700;z-index:9999;box-shadow:0 8px 24px rgba(0,0,0,.3);transition:opacity .4s,transform .4s;max-width:92vw;text-align:center}
+.gtoast.out{opacity:0;transform:translateX(-50%) translateY(-10px)}
+.goalbar{display:grid;grid-template-columns:auto 1fr auto auto;gap:12px;align-items:center;margin:0 0 14px;font-size:15px}
+.goalbar .progress{height:12px}
+@media (max-width:640px){.goalbar{grid-template-columns:1fr}}
+.linkbtn{background:none;border:0;color:inherit;text-decoration:underline;font:inherit;font-size:14px;cursor:pointer;padding:6px}
+.xpres{margin:14px auto 6px;font-size:17px}
+.codeline{margin:10px auto 0;font-size:15px;max-width:520px;padding:10px 12px;border:2px dashed rgba(127,127,127,.45);border-radius:12px}
+.code{font-family:ui-monospace,Menlo,Consolas,monospace;letter-spacing:1px;font-size:1.1em}
+.codebox{text-align:center;font-size:24px;padding:12px;border:2px dashed rgba(127,127,127,.45);border-radius:12px}
+.codein{text-transform:uppercase;font-family:ui-monospace,Menlo,Consolas,monospace;max-width:330px;font-size:18px}
+.newbadges{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:8px}
+.pstats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;text-align:center;margin-bottom:6px}
+.pstats b{display:block;font-size:24px}.pstats small{font-size:13px;opacity:.8}
+@media (max-width:640px){.pstats{grid-template-columns:repeat(2,1fr)}}
+.bgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:8px}
+.bdg{border:2px solid rgba(127,127,127,.3);border-radius:12px;padding:8px;text-align:center;opacity:.4;filter:grayscale(1);font-size:13px}
+.bdg span{font-size:26px;display:block}.bdg b{display:block}.bdg small{display:block;opacity:.8;font-size:11px}
+.bdg.on{opacity:1;filter:none;border-color:#f5b800}
+span.bdg{display:inline-block;padding:4px 10px;font-weight:700}
+button.xp{cursor:pointer;font:inherit;font-weight:800;font-size:14px}
+.xp.pulse{animation:xppulse .5s}
+@keyframes xppulse{50%{transform:scale(1.15)}}
+#profileModal .card{max-height:90vh;overflow:auto}
+.xp{font-weight:800;font-size:14px;border:2px solid #f5b800;background:#fff7d6;color:#7a5a00;border-radius:999px;padding:5px 12px}
+.pcard{padding:16px 20px;margin-bottom:16px}
+.phead{display:grid;grid-template-columns:auto 1fr auto auto;gap:18px;align-items:center}
+.pxp{text-align:center}.pxp b{display:block;font-size:24px;line-height:1.1}.pxp small{font-size:12px;opacity:.75}
+.pgoal{font-size:15px}.pgoal .progress{height:12px;margin:4px 0}.pgoal small{font-size:13px;opacity:.8}
+.pbrow{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:14px}
+.plab{font-weight:700;font-size:14px;margin-right:4px}
+.pb{width:40px;height:40px;border-radius:10px;border:2px solid rgba(127,127,127,.3);background:transparent;font-size:21px;cursor:pointer;filter:grayscale(1);opacity:.35;padding:0}
+.pb.on{filter:none;opacity:1;border-color:#f5b800}
+.pcode{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:12px;padding-top:12px;border-top:1px dashed rgba(127,127,127,.4);font-size:15px}
+#hcode[hidden]{display:none}
+.pcard.flash{animation:pflash 1s}
+@keyframes pflash{30%{box-shadow:0 0 0 4px #f5b800}}
+@media (max-width:700px){.phead{grid-template-columns:1fr 1fr 1fr}.pgoal{grid-column:1/-1;order:-1}}
+/* ===== Paket 2: Test-Modus ===== */
+.tstart{display:flex;gap:14px;align-items:center;justify-content:space-between;flex-wrap:wrap;padding:14px 20px;margin-bottom:16px}
+.testcard{max-width:640px}
+.tlab{display:block;font-weight:700;margin:10px 0 4px}.tlab .typein{margin-top:6px;display:block;width:100%}
+.tinfo{border-collapse:collapse;margin-bottom:10px;font-size:16px}.tinfo th{text-align:left;padding:4px 14px 4px 0;opacity:.75;font-weight:600}.tinfo td{padding:4px 0}
+.trules{font-size:15px;line-height:1.5;padding-left:20px}
+.opt.sel{border-color:#3b82f6;background:#e1ebff;box-shadow:0 0 0 3px #3b82f6 inset}
+.qrbox{background:#fff;padding:10px;border-radius:14px;width:min(78vw,340px);margin:14px auto}
+.qrbox svg{display:block;width:100%;height:auto}
+#qrModal .qrbox,.qrbox.big{width:min(88vw,560px)}
+.tsol{text-align:left;margin:10px auto;max-width:560px}.tsol li{margin:4px 0}
 /* ===== Grundwortschatz # & Wortlisten ===== */
 .corechip{font-weight:800} .corechip.on{background:#f59e0b;border-color:#f59e0b;color:#1a1300}
 .pill.corepill{border-color:#f59e0b;color:#b45309} .corebadge{background:#f59e0b;color:#1a1300}
@@ -228,12 +280,24 @@ header{-webkit-backdrop-filter:blur(6px)}
 @media (hover:none){ .ex:hover{transform:none} }
 @media (pointer:coarse){ .say{width:50px;height:50px} .tile{width:56px;height:60px} .wchip{padding:10px 16px} }
 #listView .lv-head{position:static!important;background:none!important}
+/* Prüf-Update: Urkunde auf schmalen Bildschirmen, gesperrte Übungen */
+.ex.off{opacity:.5;cursor:not-allowed;transform:none!important}
+.ex.off .t{text-decoration:line-through}
+@media screen and (max-width:640px){
+  .cert{aspect-ratio:auto;padding:26px 14px;gap:12px;outline-offset:-14px}
+  .cert h1{font-size:26px!important;letter-spacing:2px!important}
+  .cert .nm{font-size:26px;padding:0 10px}
+  .cert .corner{display:none}
+  .cert table{font-size:13px} .cert td{padding:2px 6px}
+  .cert .sig{gap:12px;margin:0}
+}
 </style>
 </head>
 <body>
 <header>
   <div class="logo"><div class="mark">V</div><div>Vocab Quest<small>Vokabeln trainieren · Jahrgang 6</small></div></div>
   <div class="spacer"></div>
+  <button class="xp" id="xp" onclick="Game.chip()" title="Deine XP, Abzeichen und dein Spielstand-Code">⚡ 0 XP</button>
   <label class="namebox">👤 <input id="nameIn" placeholder="Dein Vorname" maxlength="30" autocomplete="off" autocorrect="off" spellcheck="false" enterkeyhint="done"></label>
   <button class="linkbtn" onclick="soundTest()">🔊 Ton-Test</button>
   <button class="linkbtn" id="teacherBtn">Lehrkraft</button>
@@ -260,6 +324,8 @@ header{-webkit-backdrop-filter:blur(6px)}
     <button class="btn" id="closeTeacher">Schließen</button>
   </div>
 </div></div>
+<div class="modal" id="profileModal"><div class="card"><h2>⚡ Mein Fortschritt</h2><div id="profileBody"></div></div></div>
+<div class="modal" id="qrModal"><div class="card" id="qrBody"></div></div>
 <div class="modal" id="soundModal"><div class="card">
   <h2>🔊 Ton-Test</h2>
   <ul id="soundInfo" style="font-size:15px"></ul>
@@ -283,6 +349,14 @@ header{-webkit-backdrop-filter:blur(6px)}
 </div>
 <canvas id="confetti"></canvas>
 
+<script>
+/* QR-Code-Erzeugung: qrcode-generator 2.0.4, (c) Kazuhiko Arase, MIT-Lizenz */
+// Copyright (c) 2009 Kazuhiko Arase
+// Licensed under the MIT license:
+//  http://www.opensource.org/licenses/mit-license.php
+var qrcode=function(){var t=function(t,r){var e=t,n=g[r],o=null,i=0,a=null,u=[],f={},c=function(t,r){o=function(t){for(var r=new Array(t),e=0;e<t;e+=1){r[e]=new Array(t);for(var n=0;n<t;n+=1)r[e][n]=null}return r}(i=4*e+17),l(0,0),l(i-7,0),l(0,i-7),s(),h(),d(t,r),e>=7&&v(t),null==a&&(a=p(e,n,u)),w(a,r)},l=function(t,r){for(var e=-1;e<=7;e+=1)if(!(t+e<=-1||i<=t+e))for(var n=-1;n<=7;n+=1)r+n<=-1||i<=r+n||(o[t+e][r+n]=0<=e&&e<=6&&(0==n||6==n)||0<=n&&n<=6&&(0==e||6==e)||2<=e&&e<=4&&2<=n&&n<=4)},h=function(){for(var t=8;t<i-8;t+=1)null==o[t][6]&&(o[t][6]=t%2==0);for(var r=8;r<i-8;r+=1)null==o[6][r]&&(o[6][r]=r%2==0)},s=function(){for(var t=B.getPatternPosition(e),r=0;r<t.length;r+=1)for(var n=0;n<t.length;n+=1){var i=t[r],a=t[n];if(null==o[i][a])for(var u=-2;u<=2;u+=1)for(var f=-2;f<=2;f+=1)o[i+u][a+f]=-2==u||2==u||-2==f||2==f||0==u&&0==f}},v=function(t){for(var r=B.getBCHTypeNumber(e),n=0;n<18;n+=1){var a=!t&&1==(r>>n&1);o[Math.floor(n/3)][n%3+i-8-3]=a}for(n=0;n<18;n+=1){a=!t&&1==(r>>n&1);o[n%3+i-8-3][Math.floor(n/3)]=a}},d=function(t,r){for(var e=n<<3|r,a=B.getBCHTypeInfo(e),u=0;u<15;u+=1){var f=!t&&1==(a>>u&1);u<6?o[u][8]=f:u<8?o[u+1][8]=f:o[i-15+u][8]=f}for(u=0;u<15;u+=1){f=!t&&1==(a>>u&1);u<8?o[8][i-u-1]=f:u<9?o[8][15-u-1+1]=f:o[8][15-u-1]=f}o[i-8][8]=!t},w=function(t,r){for(var e=-1,n=i-1,a=7,u=0,f=B.getMaskFunction(r),c=i-1;c>0;c-=2)for(6==c&&(c-=1);;){for(var g=0;g<2;g+=1)if(null==o[n][c-g]){var l=!1;u<t.length&&(l=1==(t[u]>>>a&1)),f(n,c-g)&&(l=!l),o[n][c-g]=l,-1==(a-=1)&&(u+=1,a=7)}if((n+=e)<0||i<=n){n-=e,e=-e;break}}},p=function(t,r,e){for(var n=A.getRSBlocks(t,r),o=b(),i=0;i<e.length;i+=1){var a=e[i];o.put(a.getMode(),4),o.put(a.getLength(),B.getLengthInBits(a.getMode(),t)),a.write(o)}var u=0;for(i=0;i<n.length;i+=1)u+=n[i].dataCount;if(o.getLengthInBits()>8*u)throw"code length overflow. ("+o.getLengthInBits()+">"+8*u+")";for(o.getLengthInBits()+4<=8*u&&o.put(0,4);o.getLengthInBits()%8!=0;)o.putBit(!1);for(;!(o.getLengthInBits()>=8*u||(o.put(236,8),o.getLengthInBits()>=8*u));)o.put(17,8);return function(t,r){for(var e=0,n=0,o=0,i=new Array(r.length),a=new Array(r.length),u=0;u<r.length;u+=1){var f=r[u].dataCount,c=r[u].totalCount-f;n=Math.max(n,f),o=Math.max(o,c),i[u]=new Array(f);for(var g=0;g<i[u].length;g+=1)i[u][g]=255&t.getBuffer()[g+e];e+=f;var l=B.getErrorCorrectPolynomial(c),h=k(i[u],l.getLength()-1).mod(l);for(a[u]=new Array(l.getLength()-1),g=0;g<a[u].length;g+=1){var s=g+h.getLength()-a[u].length;a[u][g]=s>=0?h.getAt(s):0}}var v=0;for(g=0;g<r.length;g+=1)v+=r[g].totalCount;var d=new Array(v),w=0;for(g=0;g<n;g+=1)for(u=0;u<r.length;u+=1)g<i[u].length&&(d[w]=i[u][g],w+=1);for(g=0;g<o;g+=1)for(u=0;u<r.length;u+=1)g<a[u].length&&(d[w]=a[u][g],w+=1);return d}(o,n)};f.addData=function(t,r){var e=null;switch(r=r||"Byte"){case"Numeric":e=M(t);break;case"Alphanumeric":e=x(t);break;case"Byte":e=m(t);break;case"Kanji":e=L(t);break;default:throw"mode:"+r}u.push(e),a=null},f.isDark=function(t,r){if(t<0||i<=t||r<0||i<=r)throw t+","+r;return o[t][r]},f.getModuleCount=function(){return i},f.make=function(){if(e<1){for(var t=1;t<40;t++){for(var r=A.getRSBlocks(t,n),o=b(),i=0;i<u.length;i++){var a=u[i];o.put(a.getMode(),4),o.put(a.getLength(),B.getLengthInBits(a.getMode(),t)),a.write(o)}var g=0;for(i=0;i<r.length;i++)g+=r[i].dataCount;if(o.getLengthInBits()<=8*g)break}e=t}c(!1,function(){for(var t=0,r=0,e=0;e<8;e+=1){c(!0,e);var n=B.getLostPoint(f);(0==e||t>n)&&(t=n,r=e)}return r}())},f.createTableTag=function(t,r){t=t||2;var e="";e+='<table style="',e+=" border-width: 0px; border-style: none;",e+=" border-collapse: collapse;",e+=" padding: 0px; margin: "+(r=void 0===r?4*t:r)+"px;",e+='">',e+="<tbody>";for(var n=0;n<f.getModuleCount();n+=1){e+="<tr>";for(var o=0;o<f.getModuleCount();o+=1)e+='<td style="',e+=" border-width: 0px; border-style: none;",e+=" border-collapse: collapse;",e+=" padding: 0px; margin: 0px;",e+=" width: "+t+"px;",e+=" height: "+t+"px;",e+=" background-color: ",e+=f.isDark(n,o)?"#000000":"#ffffff",e+=";",e+='"/>';e+="</tr>"}return e+="</tbody>",e+="</table>"},f.createSvgTag=function(t,r,e,n){var o={};"object"==typeof arguments[0]&&(t=(o=arguments[0]).cellSize,r=o.margin,e=o.alt,n=o.title),t=t||2,r=void 0===r?4*t:r,(e="string"==typeof e?{text:e}:e||{}).text=e.text||null,e.id=e.text?e.id||"qrcode-description":null,(n="string"==typeof n?{text:n}:n||{}).text=n.text||null,n.id=n.text?n.id||"qrcode-title":null;var i,a,u,c,g=f.getModuleCount()*t+2*r,l="";for(c="l"+t+",0 0,"+t+" -"+t+",0 0,-"+t+"z ",l+='<svg version="1.1" xmlns="http://www.w3.org/2000/svg"',l+=o.scalable?"":' width="'+g+'px" height="'+g+'px"',l+=' viewBox="0 0 '+g+" "+g+'" ',l+=' preserveAspectRatio="xMinYMin meet"',l+=n.text||e.text?' role="img" aria-labelledby="'+y([n.id,e.id].join(" ").trim())+'"':"",l+=">",l+=n.text?'<title id="'+y(n.id)+'">'+y(n.text)+"</title>":"",l+=e.text?'<description id="'+y(e.id)+'">'+y(e.text)+"</description>":"",l+='<rect width="100%" height="100%" fill="white" cx="0" cy="0"/>',l+='<path d="',a=0;a<f.getModuleCount();a+=1)for(u=a*t+r,i=0;i<f.getModuleCount();i+=1)f.isDark(a,i)&&(l+="M"+(i*t+r)+","+u+c);return l+='" stroke="transparent" fill="black"/>',l+="</svg>"},f.createDataURL=function(t,r){t=t||2,r=void 0===r?4*t:r;var e=f.getModuleCount()*t+2*r,n=r,o=e-r;return I(e,e,function(r,e){if(n<=r&&r<o&&n<=e&&e<o){var i=Math.floor((r-n)/t),a=Math.floor((e-n)/t);return f.isDark(a,i)?0:1}return 1})},f.createImgTag=function(t,r,e){t=t||2,r=void 0===r?4*t:r;var n=f.getModuleCount()*t+2*r,o="";return o+="<img",o+=' src="',o+=f.createDataURL(t,r),o+='"',o+=' width="',o+=n,o+='"',o+=' height="',o+=n,o+='"',e&&(o+=' alt="',o+=y(e),o+='"'),o+="/>"};var y=function(t){for(var r="",e=0;e<t.length;e+=1){var n=t.charAt(e);switch(n){case"<":r+="&lt;";break;case">":r+="&gt;";break;case"&":r+="&amp;";break;case'"':r+="&quot;";break;default:r+=n}}return r};return f.createASCII=function(t,r){if((t=t||1)<2)return function(t){t=void 0===t?2:t;var r,e,n,o,i,a=1*f.getModuleCount()+2*t,u=t,c=a-t,g={"██":"█","█ ":"▀"," █":"▄","  ":" "},l={"██":"▀","█ ":"▀"," █":" ","  ":" "},h="";for(r=0;r<a;r+=2){for(n=Math.floor((r-u)/1),o=Math.floor((r+1-u)/1),e=0;e<a;e+=1)i="█",u<=e&&e<c&&u<=r&&r<c&&f.isDark(n,Math.floor((e-u)/1))&&(i=" "),u<=e&&e<c&&u<=r+1&&r+1<c&&f.isDark(o,Math.floor((e-u)/1))?i+=" ":i+="█",h+=t<1&&r+1>=c?l[i]:g[i];h+="\n"}return a%2&&t>0?h.substring(0,h.length-a-1)+Array(a+1).join("▀"):h.substring(0,h.length-1)}(r);t-=1,r=void 0===r?2*t:r;var e,n,o,i,a=f.getModuleCount()*t+2*r,u=r,c=a-r,g=Array(t+1).join("██"),l=Array(t+1).join("  "),h="",s="";for(e=0;e<a;e+=1){for(o=Math.floor((e-u)/t),s="",n=0;n<a;n+=1)i=1,u<=n&&n<c&&u<=e&&e<c&&f.isDark(o,Math.floor((n-u)/t))&&(i=0),s+=i?g:l;for(o=0;o<t;o+=1)h+=s+"\n"}return h.substring(0,h.length-1)},f.renderTo2dContext=function(t,r){r=r||2;for(var e=f.getModuleCount(),n=0;n<e;n++)for(var o=0;o<e;o++)t.fillStyle=f.isDark(n,o)?"black":"white",t.fillRect(o*r,n*r,r,r)},f};t.stringToBytes=(t.stringToBytesFuncs={default:function(t){for(var r=[],e=0;e<t.length;e+=1){var n=t.charCodeAt(e);r.push(255&n)}return r}}).default,t.createStringToBytes=function(t,r){var e=function(){for(var e=S(t),n=function(){var t=e.read();if(-1==t)throw"eof";return t},o=0,i={};;){var a=e.read();if(-1==a)break;var u=n(),f=n()<<8|n();i[String.fromCharCode(a<<8|u)]=f,o+=1}if(o!=r)throw o+" != "+r;return i}(),n="?".charCodeAt(0);return function(t){for(var r=[],o=0;o<t.length;o+=1){var i=t.charCodeAt(o);if(i<128)r.push(i);else{var a=e[t.charAt(o)];"number"==typeof a?(255&a)==a?r.push(a):(r.push(a>>>8),r.push(255&a)):r.push(n)}}return r}};var r,e,n,o,i,a=1,u=2,f=4,c=8,g={L:1,M:0,Q:3,H:2},l=0,h=1,s=2,v=3,d=4,w=5,p=6,y=7,B=(r=[[],[6,18],[6,22],[6,26],[6,30],[6,34],[6,22,38],[6,24,42],[6,26,46],[6,28,50],[6,30,54],[6,32,58],[6,34,62],[6,26,46,66],[6,26,48,70],[6,26,50,74],[6,30,54,78],[6,30,56,82],[6,30,58,86],[6,34,62,90],[6,28,50,72,94],[6,26,50,74,98],[6,30,54,78,102],[6,28,54,80,106],[6,32,58,84,110],[6,30,58,86,114],[6,34,62,90,118],[6,26,50,74,98,122],[6,30,54,78,102,126],[6,26,52,78,104,130],[6,30,56,82,108,134],[6,34,60,86,112,138],[6,30,58,86,114,142],[6,34,62,90,118,146],[6,30,54,78,102,126,150],[6,24,50,76,102,128,154],[6,28,54,80,106,132,158],[6,32,58,84,110,136,162],[6,26,54,82,110,138,166],[6,30,58,86,114,142,170]],e=1335,n=7973,i=function(t){for(var r=0;0!=t;)r+=1,t>>>=1;return r},(o={}).getBCHTypeInfo=function(t){for(var r=t<<10;i(r)-i(e)>=0;)r^=e<<i(r)-i(e);return 21522^(t<<10|r)},o.getBCHTypeNumber=function(t){for(var r=t<<12;i(r)-i(n)>=0;)r^=n<<i(r)-i(n);return t<<12|r},o.getPatternPosition=function(t){return r[t-1]},o.getMaskFunction=function(t){switch(t){case l:return function(t,r){return(t+r)%2==0};case h:return function(t,r){return t%2==0};case s:return function(t,r){return r%3==0};case v:return function(t,r){return(t+r)%3==0};case d:return function(t,r){return(Math.floor(t/2)+Math.floor(r/3))%2==0};case w:return function(t,r){return t*r%2+t*r%3==0};case p:return function(t,r){return(t*r%2+t*r%3)%2==0};case y:return function(t,r){return(t*r%3+(t+r)%2)%2==0};default:throw"bad maskPattern:"+t}},o.getErrorCorrectPolynomial=function(t){for(var r=k([1],0),e=0;e<t;e+=1)r=r.multiply(k([1,C.gexp(e)],0));return r},o.getLengthInBits=function(t,r){if(1<=r&&r<10)switch(t){case a:return 10;case u:return 9;case f:case c:return 8;default:throw"mode:"+t}else if(r<27)switch(t){case a:return 12;case u:return 11;case f:return 16;case c:return 10;default:throw"mode:"+t}else{if(!(r<41))throw"type:"+r;switch(t){case a:return 14;case u:return 13;case f:return 16;case c:return 12;default:throw"mode:"+t}}},o.getLostPoint=function(t){for(var r=t.getModuleCount(),e=0,n=0;n<r;n+=1)for(var o=0;o<r;o+=1){for(var i=0,a=t.isDark(n,o),u=-1;u<=1;u+=1)if(!(n+u<0||r<=n+u))for(var f=-1;f<=1;f+=1)o+f<0||r<=o+f||0==u&&0==f||a==t.isDark(n+u,o+f)&&(i+=1);i>5&&(e+=3+i-5)}for(n=0;n<r-1;n+=1)for(o=0;o<r-1;o+=1){var c=0;t.isDark(n,o)&&(c+=1),t.isDark(n+1,o)&&(c+=1),t.isDark(n,o+1)&&(c+=1),t.isDark(n+1,o+1)&&(c+=1),0!=c&&4!=c||(e+=3)}for(n=0;n<r;n+=1)for(o=0;o<r-6;o+=1)t.isDark(n,o)&&!t.isDark(n,o+1)&&t.isDark(n,o+2)&&t.isDark(n,o+3)&&t.isDark(n,o+4)&&!t.isDark(n,o+5)&&t.isDark(n,o+6)&&(e+=40);for(o=0;o<r;o+=1)for(n=0;n<r-6;n+=1)t.isDark(n,o)&&!t.isDark(n+1,o)&&t.isDark(n+2,o)&&t.isDark(n+3,o)&&t.isDark(n+4,o)&&!t.isDark(n+5,o)&&t.isDark(n+6,o)&&(e+=40);var g=0;for(o=0;o<r;o+=1)for(n=0;n<r;n+=1)t.isDark(n,o)&&(g+=1);return e+=Math.abs(100*g/r/r-50)/5*10},o),C=function(){for(var t=new Array(256),r=new Array(256),e=0;e<8;e+=1)t[e]=1<<e;for(e=8;e<256;e+=1)t[e]=t[e-4]^t[e-5]^t[e-6]^t[e-8];for(e=0;e<255;e+=1)r[t[e]]=e;var n={glog:function(t){if(t<1)throw"glog("+t+")";return r[t]},gexp:function(r){for(;r<0;)r+=255;for(;r>=256;)r-=255;return t[r]}};return n}();function k(t,r){if(void 0===t.length)throw t.length+"/"+r;var e=function(){for(var e=0;e<t.length&&0==t[e];)e+=1;for(var n=new Array(t.length-e+r),o=0;o<t.length-e;o+=1)n[o]=t[o+e];return n}(),n={getAt:function(t){return e[t]},getLength:function(){return e.length},multiply:function(t){for(var r=new Array(n.getLength()+t.getLength()-1),e=0;e<n.getLength();e+=1)for(var o=0;o<t.getLength();o+=1)r[e+o]^=C.gexp(C.glog(n.getAt(e))+C.glog(t.getAt(o)));return k(r,0)},mod:function(t){if(n.getLength()-t.getLength()<0)return n;for(var r=C.glog(n.getAt(0))-C.glog(t.getAt(0)),e=new Array(n.getLength()),o=0;o<n.getLength();o+=1)e[o]=n.getAt(o);for(o=0;o<t.getLength();o+=1)e[o]^=C.gexp(C.glog(t.getAt(o))+r);return k(e,0).mod(t)}};return n}var A=function(){var t=[[1,26,19],[1,26,16],[1,26,13],[1,26,9],[1,44,34],[1,44,28],[1,44,22],[1,44,16],[1,70,55],[1,70,44],[2,35,17],[2,35,13],[1,100,80],[2,50,32],[2,50,24],[4,25,9],[1,134,108],[2,67,43],[2,33,15,2,34,16],[2,33,11,2,34,12],[2,86,68],[4,43,27],[4,43,19],[4,43,15],[2,98,78],[4,49,31],[2,32,14,4,33,15],[4,39,13,1,40,14],[2,121,97],[2,60,38,2,61,39],[4,40,18,2,41,19],[4,40,14,2,41,15],[2,146,116],[3,58,36,2,59,37],[4,36,16,4,37,17],[4,36,12,4,37,13],[2,86,68,2,87,69],[4,69,43,1,70,44],[6,43,19,2,44,20],[6,43,15,2,44,16],[4,101,81],[1,80,50,4,81,51],[4,50,22,4,51,23],[3,36,12,8,37,13],[2,116,92,2,117,93],[6,58,36,2,59,37],[4,46,20,6,47,21],[7,42,14,4,43,15],[4,133,107],[8,59,37,1,60,38],[8,44,20,4,45,21],[12,33,11,4,34,12],[3,145,115,1,146,116],[4,64,40,5,65,41],[11,36,16,5,37,17],[11,36,12,5,37,13],[5,109,87,1,110,88],[5,65,41,5,66,42],[5,54,24,7,55,25],[11,36,12,7,37,13],[5,122,98,1,123,99],[7,73,45,3,74,46],[15,43,19,2,44,20],[3,45,15,13,46,16],[1,135,107,5,136,108],[10,74,46,1,75,47],[1,50,22,15,51,23],[2,42,14,17,43,15],[5,150,120,1,151,121],[9,69,43,4,70,44],[17,50,22,1,51,23],[2,42,14,19,43,15],[3,141,113,4,142,114],[3,70,44,11,71,45],[17,47,21,4,48,22],[9,39,13,16,40,14],[3,135,107,5,136,108],[3,67,41,13,68,42],[15,54,24,5,55,25],[15,43,15,10,44,16],[4,144,116,4,145,117],[17,68,42],[17,50,22,6,51,23],[19,46,16,6,47,17],[2,139,111,7,140,112],[17,74,46],[7,54,24,16,55,25],[34,37,13],[4,151,121,5,152,122],[4,75,47,14,76,48],[11,54,24,14,55,25],[16,45,15,14,46,16],[6,147,117,4,148,118],[6,73,45,14,74,46],[11,54,24,16,55,25],[30,46,16,2,47,17],[8,132,106,4,133,107],[8,75,47,13,76,48],[7,54,24,22,55,25],[22,45,15,13,46,16],[10,142,114,2,143,115],[19,74,46,4,75,47],[28,50,22,6,51,23],[33,46,16,4,47,17],[8,152,122,4,153,123],[22,73,45,3,74,46],[8,53,23,26,54,24],[12,45,15,28,46,16],[3,147,117,10,148,118],[3,73,45,23,74,46],[4,54,24,31,55,25],[11,45,15,31,46,16],[7,146,116,7,147,117],[21,73,45,7,74,46],[1,53,23,37,54,24],[19,45,15,26,46,16],[5,145,115,10,146,116],[19,75,47,10,76,48],[15,54,24,25,55,25],[23,45,15,25,46,16],[13,145,115,3,146,116],[2,74,46,29,75,47],[42,54,24,1,55,25],[23,45,15,28,46,16],[17,145,115],[10,74,46,23,75,47],[10,54,24,35,55,25],[19,45,15,35,46,16],[17,145,115,1,146,116],[14,74,46,21,75,47],[29,54,24,19,55,25],[11,45,15,46,46,16],[13,145,115,6,146,116],[14,74,46,23,75,47],[44,54,24,7,55,25],[59,46,16,1,47,17],[12,151,121,7,152,122],[12,75,47,26,76,48],[39,54,24,14,55,25],[22,45,15,41,46,16],[6,151,121,14,152,122],[6,75,47,34,76,48],[46,54,24,10,55,25],[2,45,15,64,46,16],[17,152,122,4,153,123],[29,74,46,14,75,47],[49,54,24,10,55,25],[24,45,15,46,46,16],[4,152,122,18,153,123],[13,74,46,32,75,47],[48,54,24,14,55,25],[42,45,15,32,46,16],[20,147,117,4,148,118],[40,75,47,7,76,48],[43,54,24,22,55,25],[10,45,15,67,46,16],[19,148,118,6,149,119],[18,75,47,31,76,48],[34,54,24,34,55,25],[20,45,15,61,46,16]],r=function(t,r){var e={};return e.totalCount=t,e.dataCount=r,e},e={};return e.getRSBlocks=function(e,n){var o=function(r,e){switch(e){case g.L:return t[4*(r-1)+0];case g.M:return t[4*(r-1)+1];case g.Q:return t[4*(r-1)+2];case g.H:return t[4*(r-1)+3];default:return}}(e,n);if(void 0===o)throw"bad rs block @ typeNumber:"+e+"/errorCorrectionLevel:"+n;for(var i=o.length/3,a=[],u=0;u<i;u+=1)for(var f=o[3*u+0],c=o[3*u+1],l=o[3*u+2],h=0;h<f;h+=1)a.push(r(c,l));return a},e}(),b=function(){var t=[],r=0,e={getBuffer:function(){return t},getAt:function(r){var e=Math.floor(r/8);return 1==(t[e]>>>7-r%8&1)},put:function(t,r){for(var n=0;n<r;n+=1)e.putBit(1==(t>>>r-n-1&1))},getLengthInBits:function(){return r},putBit:function(e){var n=Math.floor(r/8);t.length<=n&&t.push(0),e&&(t[n]|=128>>>r%8),r+=1}};return e},M=function(t){var r=a,e=t,n={getMode:function(){return r},getLength:function(t){return e.length},write:function(t){for(var r=e,n=0;n+2<r.length;)t.put(o(r.substring(n,n+3)),10),n+=3;n<r.length&&(r.length-n==1?t.put(o(r.substring(n,n+1)),4):r.length-n==2&&t.put(o(r.substring(n,n+2)),7))}},o=function(t){for(var r=0,e=0;e<t.length;e+=1)r=10*r+i(t.charAt(e));return r},i=function(t){if("0"<=t&&t<="9")return t.charCodeAt(0)-"0".charCodeAt(0);throw"illegal char :"+t};return n},x=function(t){var r=u,e=t,n={getMode:function(){return r},getLength:function(t){return e.length},write:function(t){for(var r=e,n=0;n+1<r.length;)t.put(45*o(r.charAt(n))+o(r.charAt(n+1)),11),n+=2;n<r.length&&t.put(o(r.charAt(n)),6)}},o=function(t){if("0"<=t&&t<="9")return t.charCodeAt(0)-"0".charCodeAt(0);if("A"<=t&&t<="Z")return t.charCodeAt(0)-"A".charCodeAt(0)+10;switch(t){case" ":return 36;case"$":return 37;case"%":return 38;case"*":return 39;case"+":return 40;case"-":return 41;case".":return 42;case"/":return 43;case":":return 44;default:throw"illegal char :"+t}};return n},m=function(r){var e=f,n=t.stringToBytes(r),o={getMode:function(){return e},getLength:function(t){return n.length},write:function(t){for(var r=0;r<n.length;r+=1)t.put(n[r],8)}};return o},L=function(r){var e=c,n=t.stringToBytesFuncs.SJIS;if(!n)throw"sjis not supported.";!function(){var t=n("友");if(2!=t.length||38726!=(t[0]<<8|t[1]))throw"sjis not supported."}();var o=n(r),i={getMode:function(){return e},getLength:function(t){return~~(o.length/2)},write:function(t){for(var r=o,e=0;e+1<r.length;){var n=(255&r[e])<<8|255&r[e+1];if(33088<=n&&n<=40956)n-=33088;else{if(!(57408<=n&&n<=60351))throw"illegal char at "+(e+1)+"/"+n;n-=49472}n=192*(n>>>8&255)+(255&n),t.put(n,13),e+=2}if(e<r.length)throw"illegal char at "+(e+1)}};return i},D=function(){var t=[],r={writeByte:function(r){t.push(255&r)},writeShort:function(t){r.writeByte(t),r.writeByte(t>>>8)},writeBytes:function(t,e,n){e=e||0,n=n||t.length;for(var o=0;o<n;o+=1)r.writeByte(t[o+e])},writeString:function(t){for(var e=0;e<t.length;e+=1)r.writeByte(t.charCodeAt(e))},toByteArray:function(){return t},toString:function(){var r="";r+="[";for(var e=0;e<t.length;e+=1)e>0&&(r+=","),r+=t[e];return r+="]"}};return r},S=function(t){var r=t,e=0,n=0,o=0,i={read:function(){for(;o<8;){if(e>=r.length){if(0==o)return-1;throw"unexpected end of file./"+o}var t=r.charAt(e);if(e+=1,"="==t)return o=0,-1;t.match(/^\s$/)||(n=n<<6|a(t.charCodeAt(0)),o+=6)}var i=n>>>o-8&255;return o-=8,i}},a=function(t){if(65<=t&&t<=90)return t-65;if(97<=t&&t<=122)return t-97+26;if(48<=t&&t<=57)return t-48+52;if(43==t)return 62;if(47==t)return 63;throw"c:"+t};return i},I=function(t,r,e){for(var n=function(t,r){var e=t,n=r,o=new Array(t*r),i={setPixel:function(t,r,n){o[r*e+t]=n},write:function(t){t.writeString("GIF87a"),t.writeShort(e),t.writeShort(n),t.writeByte(128),t.writeByte(0),t.writeByte(0),t.writeByte(0),t.writeByte(0),t.writeByte(0),t.writeByte(255),t.writeByte(255),t.writeByte(255),t.writeString(","),t.writeShort(0),t.writeShort(0),t.writeShort(e),t.writeShort(n),t.writeByte(0);var r=a(2);t.writeByte(2);for(var o=0;r.length-o>255;)t.writeByte(255),t.writeBytes(r,o,255),o+=255;t.writeByte(r.length-o),t.writeBytes(r,o,r.length-o),t.writeByte(0),t.writeString(";")}},a=function(t){for(var r=1<<t,e=1+(1<<t),n=t+1,i=u(),a=0;a<r;a+=1)i.add(String.fromCharCode(a));i.add(String.fromCharCode(r)),i.add(String.fromCharCode(e));var f,c,g,l=D(),h=(f=l,c=0,g=0,{write:function(t,r){if(t>>>r!=0)throw"length over";for(;c+r>=8;)f.writeByte(255&(t<<c|g)),r-=8-c,t>>>=8-c,g=0,c=0;g|=t<<c,c+=r},flush:function(){c>0&&f.writeByte(g)}});h.write(r,n);var s=0,v=String.fromCharCode(o[s]);for(s+=1;s<o.length;){var d=String.fromCharCode(o[s]);s+=1,i.contains(v+d)?v+=d:(h.write(i.indexOf(v),n),i.size()<4095&&(i.size()==1<<n&&(n+=1),i.add(v+d)),v=d)}return h.write(i.indexOf(v),n),h.write(e,n),h.flush(),l.toByteArray()},u=function(){var t={},r=0,e={add:function(n){if(e.contains(n))throw"dup key:"+n;t[n]=r,r+=1},size:function(){return r},indexOf:function(r){return t[r]},contains:function(r){return void 0!==t[r]}};return e};return i}(t,r),o=0;o<r;o+=1)for(var i=0;i<t;i+=1)n.setPixel(i,o,e(i,o));var a=D();n.write(a);for(var u=function(){var t=0,r=0,e=0,n="",o={},i=function(t){n+=String.fromCharCode(a(63&t))},a=function(t){if(t<0);else{if(t<26)return 65+t;if(t<52)return t-26+97;if(t<62)return t-52+48;if(62==t)return 43;if(63==t)return 47}throw"n:"+t};return o.writeByte=function(n){for(t=t<<8|255&n,r+=8,e+=1;r>=6;)i(t>>>r-6),r-=6},o.flush=function(){if(r>0&&(i(t<<6-r),t=0,r=0),e%3!=0)for(var o=3-e%3,a=0;a<o;a+=1)n+="="},o.toString=function(){return n},o}(),f=a.toByteArray(),c=0;c<f.length;c+=1)u.writeByte(f[c]);return u.flush(),"data:image/gif;base64,"+u};return t}();qrcode.stringToBytesFuncs["UTF-8"]=function(t){return function(t){for(var r=[],e=0;e<t.length;e++){var n=t.charCodeAt(e);n<128?r.push(n):n<2048?r.push(192|n>>6,128|63&n):n<55296||n>=57344?r.push(224|n>>12,128|n>>6&63,128|63&n):(e++,n=65536+((1023&n)<<10|1023&t.charCodeAt(e)),r.push(240|n>>18,128|n>>12&63,128|n>>6&63,128|63&n))}return r}(t)},function(t){"function"==typeof define&&define.amd?define([],t):"object"==typeof exports&&(module.exports=t())}(function(){return qrcode});!function(n){n.stringToBytes=n.stringToBytesFuncs["UTF-8"]}(qrcode);
+
+</script>
 <script>
 /* =========================================================
    VOKABELDATEN – Orange Line 2 (Klett), Vocabulary S. 241–260
@@ -937,13 +1011,23 @@ function units(){
   return [...map.values()];
 }
 const unitById = id => units().find(u => u.id === id);
+/* Mehrfachauswahl: S.station ist "all" oder eine Liste von Station-IDs (mit Komma getrennt, in Buchreihenfolge) */
+const selIds = () => S.station === "all" ? [] : String(S.station).split(",");
+function setStations(ids){
+  const u = unitById(S.unit);
+  const ordered = u.stations.map(s => s.id).filter(id => ids.includes(id));
+  S.station = (!ordered.length || ordered.length === u.stations.length) ? "all" : ordered.join(",");
+}
 function stationName(){
   const u = unitById(S.unit); if (!u) return "";
-  return S.station === "all" ? "Alle Stations" : (u.stations.find(s => s.id === S.station) || {}).name || "";
+  if (S.station === "all") return "Alle Stations";
+  const ids = selIds();
+  return u.stations.filter(s => ids.includes(s.id)).map(s => s.name).join(" + ");
 }
 function words(){
   const u = unitById(S.unit); if (!u) return [];
-  const st = S.station === "all" ? u.stations : u.stations.filter(s => s.id === S.station);
+  const ids = selIds();
+  const st = S.station === "all" ? u.stations : u.stations.filter(s => ids.includes(s.id));
   const seen = new Set();
   return st.flatMap(s => s.words || []).filter(w => !S.core || w.core).filter(w => { const k = w.en + "|" + w.de; if (seen.has(k)) return false; seen.add(k); return true; });
 }
@@ -962,7 +1046,8 @@ const EXERCISES = [
   { id:"sort", ico:"🕸️", t:"Wortnetze", d:"Sortiere die Wörter in Gruppen." },
   { id:"gaps", ico:"✏️", t:"Lücken & Schreiben", d:"Setze Wörter ein und schreibe sie." },
   { id:"forms", ico:"🔁", t:"Wortformen", d:"Verben, Adjektive und Adverbien verändern." },
-  { id:"pairs", ico:"🔗", t:"Wortpaare", d:"Gegenteile, gleiche Bedeutung, Wortfamilien." }
+  { id:"pairs", ico:"🔗", t:"Wortpaare", d:"Gegenteile, gleiche Bedeutung, Wortfamilien." },
+  { id:"mistakes", ico:"🎯", t:"Fehlerwörter", d:"Übe gezielt Wörter, bei denen du dich vertan hast.", extra:true }
 ];
 const resKey = ex => [S.unit, S.station, S.level + (S.core ? "#" : ""), ex].join("|");
 
@@ -1086,20 +1171,24 @@ function confetti(){
    STARTSEITE: Auswahl Unit → Station → Niveau
    ========================================================= */
 function home(){
+  if (typeof TST !== "undefined") TST = null;
   const us = units();
   if (!unitById(S.unit)) { S.unit = us[0]?.id; S.station = "all"; }
   const u = unitById(S.unit);
-  if (S.station !== "all" && !u.stations.some(s => s.id === S.station)) S.station = "all";
+  if (S.station !== "all") setStations(selIds().filter(id => u.stations.some(s => s.id === id)));
   app.innerHTML = `
     <h1>Hallo${S.name ? " " + esc(S.name) : ""}! 👋 Was möchtest du üben?</h1>
+    ${Game.homeHTML()}
+    <div class="card tstart"><div><b>📝 Test schreiben</b><br><span class="muted">Hast du einen Test-Code von deiner Lehrkraft?</span></div><button class="btn teal" onclick="testHome()">Test starten</button></div>
     <div class="card">
       <div class="step"><b>1</b> Wähle deine Unit</div>
       <select id="unitSel">${us.map(x => `<option value="${esc(x.id)}" ${x.id === S.unit ? "selected" : ""}>${esc(x.name)}</option>`).join("")}</select>
-      <div class="step"><b>2</b> Wähle eine Station</div>
+      <div class="step"><b>2</b> Wähle eine oder mehrere Stations</div>
       <div class="row" id="stChips">
         <button class="chip ${S.station === "all" ? "on" : ""}" data-s="all">Alle Stations</button>
-        ${u.stations.map(s => `<button class="chip ${S.station === s.id ? "on" : ""}" data-s="${esc(s.id)}">${esc(s.name)}</button>`).join("")}
+        ${u.stations.map(s => `<button class="chip ${selIds().includes(s.id) ? "on" : ""}" data-s="${esc(s.id)}">${esc(s.name)}</button>`).join("")}
       </div>
+      <p class="muted" style="font-size:14px;margin:6px 0 0">Tipp: Du kannst mehrere Stations antippen und so kombinieren.</p>
       <div class="row" style="margin-top:12px"><button class="chip corechip ${S.core ? "on" : ""}" id="coreChip" title="Grundwortschatz: die häufigsten Wörter jeder Station"># Nur Grundwortschatz</button>
         <span class="muted" style="font-size:15px">${words().length} Vokabeln ausgewählt${S.core ? " (Grundwortschatz #)" : ""}</span></div>
       <div class="step"><b>3</b> Wähle dein Niveau</div>
@@ -1111,7 +1200,12 @@ function home(){
       </div>
     </div>`;
   $("#unitSel").onchange = e => { S.unit = e.target.value; S.station = "all"; home(); };
-  document.querySelectorAll("#stChips .chip").forEach(b => b.onclick = () => { S.station = b.dataset.s; home(); });
+  document.querySelectorAll("#stChips .chip").forEach(b => b.onclick = () => {
+    const id = b.dataset.s;
+    if (id === "all") S.station = "all";
+    else { const ids = selIds(); setStations(ids.includes(id) ? ids.filter(x => x !== id) : [...ids, id]); }
+    home();
+  });
   document.querySelectorAll(".lvl").forEach(b => b.onclick = () => { if (S.level !== b.dataset.l) S.core = b.dataset.l === "b"; S.level = b.dataset.l; home(); });
   $("#coreChip").onclick = () => { S.core = !S.core; home(); };
   $("#go").onclick = () => { store.set("vq_last", { unit: S.unit, station: S.station, level: S.level, core: S.core }); menu(); };
@@ -1122,7 +1216,17 @@ function crumbs(){
   return `<div class="crumbs"><span class="pill">${esc(unitById(S.unit).name)}</span><span class="pill">${esc(stationName())}</span><span class="pill ${L.cls}">Niveau ${L.tag}</span>${S.core ? '<span class="pill corepill"># Grundwortschatz</span>' : ""}</div>`;
 }
 
-function runEx(id){ ({ cards, memory, sort, gaps, forms, pairs })[id](); }
+function exAvailable(id){
+  const ws = words();
+  if (id === "grammar" || id === "pairs") return true;
+  if (id === "memory") return ws.length >= 2;
+  if (id === "sort") return ["field", "type"].some(m => groupsFor(ws, m).keys.length >= 2);
+  if (id === "forms") return buildFormTasks(ws, S.level).length > 0;
+  if (id === "mistakes") return Game.mistakeWords().length > 0;
+  return ws.length > 0;
+}
+function moreHint(){ return S.station !== "all" ? "Wähle zusätzliche Stations aus." : S.core ? "Schalte „# Nur Grundwortschatz“ aus." : "Wähle eine andere Unit."; }
+function runEx(id){ Game.startEx(id); ({ cards, memory, sort, gaps, forms, pairs, mistakes: () => { const l = Game.mistakeWords(); l.length ? gaps(l) : noTasks('🎯 Fehlerwörter'); } })[id](); }
 /* ---------- Übungsmenü ---------- */
 function menu(){
   app.innerHTML = `
@@ -1131,14 +1235,15 @@ function menu(){
     <h1 style="margin-top:16px">Wähle eine Übung</h1>
     ${crumbs()}
     <div class="grid g2">
-      ${EXERCISES.map(e => { const r = RESULTS[resKey(e.id)];
+      ${EXERCISES.map(e => { const r = RESULTS[resKey(e.id)]; const av = exAvailable(e.id);
+        if (!av) return `<button class="ex off" data-e="${e.id}" disabled><span class="ico">${e.ico}</span><span class="t">${e.t}</span><span class="d">${e.id === "mistakes" ? "Noch keine Fehlerwörter in dieser Auswahl. 👍" : "Für diese Auswahl gibt es zu wenige passende Wörter. " + moreHint()}</span></button>`;
         return `<button class="ex" data-e="${e.id}"><span class="ico">${e.ico}</span><span class="t">${e.t}</span><span class="d">${e.d}</span>
         <span class="row">${stars(r?.best)}<span class="muted" style="font-size:14px">${r ? "Bestes Ergebnis: " + r.best + " %" : "Noch nicht geübt"}</span></span></button>`; }).join("")}
     </div>
     <p class="note" style="margin-top:18px">💡 Tipp: Übe zuerst mit den Karteikarten. Für die Urkunde zählt dein bestes Ergebnis in jeder Übung.</p>`;
   $("#back").onclick = home;
   $("#cert").onclick = certificate;
-  document.querySelectorAll(".ex").forEach(b => b.onclick = () => runEx(b.dataset.e));
+  document.querySelectorAll(".ex:not(.off)").forEach(b => b.onclick = () => runEx(b.dataset.e));
 }
 
 function frame(title, instrDe, instrEn){
@@ -1159,12 +1264,14 @@ function finish(ex, got, total){
   const k = resKey(ex); const old = RESULTS[k];
   RESULTS[k] = { best: Math.max(pct, old?.best || 0), last: pct, date: new Date().toISOString(), name: S.name };
   store.set("vq_results", RESULTS);
+  Game.finishEx(ex, pct);
   const msg = pct >= 90 ? ["🏆", "Super! Du bist ein Vocab Champion!"] : pct >= 70 ? ["🌟", "Toll gemacht!"] : pct >= 50 ? ["👍", "Gut! Übe noch ein bisschen."] : ["💪", "Dranbleiben! Versuch es gleich noch einmal."];
   if (pct >= 70) confetti();
   app.innerHTML = `${crumbs()}<div class="card result">
     <div class="big-emo">${msg[0]}</div><h1>${msg[1]}</h1>
     <div class="pct">${pct} %</div>${stars(pct)}
     <p class="muted">${(old && pct > old.best) ? "Neuer Rekord! 🎉 " : ""}Dein bestes Ergebnis: ${RESULTS[k].best} %</p>
+    ${Game.resultHTML()}
     <div class="row" style="justify-content:center;margin-top:16px">
       <button class="btn" id="again">🔁 Nochmal</button><button class="btn sec" id="toMenu">Andere Übung</button><button class="btn teal" id="toCert">🏅 Urkunde</button>
     </div></div>`;
@@ -1203,6 +1310,7 @@ function cards(){
     $("#fc").onclick = () => { const fc = $("#fc"); fc.classList.toggle("flip"); $("#rate").classList.remove("hidden"); if (prod && fc.classList.contains("flip")) speak(w.en); };
     const rate = v => {
       queue.shift();
+      if (v === 3) Game.correct(w, true, 4); else if (!isRepeat) Game.wrong(w); else Game.miss();
       if (!isRepeat){ seen.add(w); done++; got += v === 3 ? 1 : v === 2 ? .5 : 0; setScore(got); setProg(done, total); }
       if (v < 3 && !isRepeat) queue.push(w);
       show();
@@ -1221,7 +1329,14 @@ function cards(){
 function memory(){
   let n = { b: 5, 1: 6, 2: 8 }[S.level];
   const st = frame("🧠 Memory", "Decke zwei Karten auf. Finde immer das englische Wort und die passende Übersetzung.", "Find the pairs.");
-  const pick = shuffle(words()).slice(0, Math.min(n, words().length));
+  /* keine zwei Karten mit gleichem englischen oder deutschen Text (sonst nicht unterscheidbar) */
+  const pick = [], seenTxt = new Set();
+  for (const w of shuffle(words())){
+    const e = norm(w.en), d = norm(w.de);
+    if (seenTxt.has(e) || seenTxt.has(d)) continue;
+    seenTxt.add(e); seenTxt.add(d); pick.push(w);
+    if (pick.length >= n) break;
+  }
   if (pick.length < 2) return noTasks("🧠 Memory");
   n = pick.length;
   const deck = shuffle(pick.flatMap((w, i) => [
@@ -1240,7 +1355,7 @@ function memory(){
       tries++; $("#tries").textContent = "Versuche: " + tries;
       const [[b1, c1], [b2, c2]] = open; open = [];
       if (c1.i === c2.i && c1.en !== c2.en){
-        pairs++; beep(true);
+        pairs++; beep(true); Game.correct(null, true, 5);
         setTimeout(() => { [b1, b2].forEach(x => { x.classList.add("done", "pop"); }); }, 250);
         setScore(pairs); setProg(pairs, n);
         if (pairs === n){
@@ -1249,7 +1364,7 @@ function memory(){
           setTimeout(() => finish("memory", score, 100), 900);
         }
       } else {
-        lock = true;
+        Game.miss(); lock = true;
         setTimeout(() => { [b1, b2].forEach(x => { x.classList.remove("open", "en"); x.textContent = "?"; }); lock = false; }, 1100);
       }
     }
@@ -1270,7 +1385,7 @@ function sort(mode){
   const lv = S.level, ws = words();
   if (!mode){
     const ok = ["field", "type"].filter(m => groupsFor(ws, m).keys.length >= 2);
-    if (!ok.length){ frame("🕸️ Wortnetze", "Für diese Auswahl gibt es zu wenige Wortgruppen. Wähle „Alle Stations“ oder eine andere Station.").insertAdjacentHTML("beforeend", '<button class="btn" onclick="menu()">Zurück</button>'); return; }
+    if (!ok.length){ frame("🕸️ Wortnetze", "Für diese Auswahl gibt es zu wenige Wortgruppen. " + moreHint()).insertAdjacentHTML("beforeend", '<button class="btn" onclick="menu()">Zurück</button>'); return; }
     if (ok.length === 1) return sort(ok[0]);
     const st = frame("🕸️ Wortnetze", "Wie möchtest du die Wörter sortieren?", "Choose how to sort the words.");
     st.innerHTML = `<div class="grid g2">
@@ -1303,9 +1418,9 @@ function sort(mode){
       if (!sel) return; const it = items[sel.dataset.i];
       if (it.c === bx.dataset.c){
         beep(true); sel.classList.remove("sel"); sel.classList.add("placed", "ok"); sel.draggable = false; bx.querySelector(".in").appendChild(sel);
-        if (!miss.has(it)) got++; done++; setScore(got); setProg(done, total); sel = null;
+        if (!miss.has(it)){ got++; Game.correct(null, true, 6); } done++; setScore(got); setProg(done, total); sel = null;
         if (done === items.length) setTimeout(() => oddRounds.length ? runOdd() : finish("sort", got, total), 700);
-      } else { beep(false); miss.add(it); sel.classList.add("shake", "oops"); const s = sel; setTimeout(() => s.classList.remove("shake", "oops"), 400); }
+      } else { beep(false); Game.miss(); miss.add(it); sel.classList.add("shake", "oops"); const s = sel; setTimeout(() => s.classList.remove("shake", "oops"), 400); }
     };
     bx.onclick = drop;
     bx.ondragover = e => { e.preventDefault(); bx.classList.add("hot"); };
@@ -1324,10 +1439,10 @@ function sort(mode){
         const w = R.opts[b.dataset.i];
         if (w === R.odd){
           beep(true); b.classList.add("ok"); b.style.borderColor = "var(--basis)"; b.style.background = "#e6f6ec";
-          if (!tried) got++; done++; setScore(got); setProg(done, total);
+          if (!tried){ got++; Game.correct(null, true, 8); } done++; setScore(got); setProg(done, total);
           $("#fb").className = "fb good"; $("#fb").textContent = `Richtig! Die anderen gehören zu „${R.cat}“.`;
           r++; setTimeout(round, 1500);
-        } else { beep(false); tried = true; b.classList.add("shake"); b.style.borderColor = "var(--verb)"; }
+        } else { beep(false); Game.miss(); tried = true; b.classList.add("shake"); b.style.borderColor = "var(--verb)"; }
       });
     })();
   }
@@ -1350,9 +1465,9 @@ function buildOdd(G){
    ★:     Lückensatz (4 Wörter) · Buchstabensalat · Schreiben mit Anfangsbuchstabe
    ★★:    Deutsch → Englisch frei schreiben · Lückensatz selbst schreiben
    ========================================================= */
-function gaps(){
-  const lv = S.level, all = words();
-  const pool = shuffle(all).slice(0, Math.min(10, all.length));
+function gaps(list){
+  const lv = S.level, all = words(), src = list || all, exId = list ? "mistakes" : "gaps";
+  const pool = shuffle(src).slice(0, Math.min(10, src.length));
   const cycle = { b: ["mean", "gapc"], 1: ["gapc", "scramble", "hint"], 2: ["type", "gapt"] }[lv];
   const tasks = pool.map((w, i) => {
     let t = cycle[i % cycle.length];
@@ -1360,10 +1475,16 @@ function gaps(){
     if (t === "scramble" && baseForm(w.en).length > 12) t = "hint";
     return { w, t };
   });
-  const st = frame("✏️ Lücken & Schreiben", "Lies genau und löse die Aufgabe. Mit 🔊 kannst du dir das Wort anhören.", "Read carefully and fill in the word.");
-  const distract = (w, n, f) => shuffle(all.filter(x => x !== w && f(x) !== f(w))).sort((a, b) => (b.type === w.type) - (a.type === w.type)).slice(0, n);
+  const st = frame(list ? "🎯 Fehlerwörter" : "✏️ Lücken & Schreiben", list ? "Diese Wörter waren schwierig für dich. Wenn du ein Wort beim ersten Versuch richtig hast, verschwindet es nach und nach aus der Liste." : "Lies genau und löse die Aufgabe. Mit 🔊 kannst du dir das Wort anhören.", "Read carefully and fill in the word.");
+  const distract = (w, n, f) => {   /* Ablenker ohne Dopplungen und nie gleichlautend mit der Lösung */
+    const out = [], seen = new Set([norm(f(w))]);
+    for (const x of shuffle(all.filter(x => x !== w)).sort((a, b) => (b.type === w.type) - (a.type === w.type))){
+      const k = norm(f(x)); if (seen.has(k)) continue; seen.add(k); out.push(x); if (out.length >= n) break;
+    }
+    return out;
+  };
   let choice, typing, next, award;
-  const E = quiz(st, tasks.map(tk => ({ run: () => run(tk) })), "gaps");
+  const E = quiz(st, tasks.map(tk => ({ run: () => run(tk), word: tk.w })), exId);
   ({ choice, typing, next, award } = E);
 
   function run(tk){
@@ -1376,7 +1497,8 @@ function gaps(){
     }
     else if (t === "gapc"){
       const n = lv === "b" ? 2 : 3;
-      const opts = shuffle([g.answer, ...distract(w, n, x => baseForm(x.en)).map(x => gapOf(x)?.answer || baseForm(x.en))]);
+      const cand = [g.answer, ...distract(w, n + 3, x => baseForm(x.en)).map(x => gapOf(x)?.answer || baseForm(x.en))];
+      const opts = shuffle(cand.filter((x, i) => cand.findIndex(y => norm(y) === norm(x)) === i).slice(0, n + 1));
       choice(`<p class="muted">Welches Wort passt in die Lücke?${lv === "b" ? ` <b>${w.emoji || ""} ${esc(w.de)}</b>` : ""}</p>${gapSent()}`, opts, g.answer,
         () => { $("#gp").textContent = g.answer; speak(plain(w.ex)); });
     }
@@ -1388,18 +1510,20 @@ function gaps(){
         <div class="prompt">${w.emoji ? `<span class="emo">${w.emoji}</span>` : ""}${esc(w.de)}</div>
         <div class="built" id="built"></div>
         <div class="tiles">${letters.map((l, k) => `<button class="tile" data-k="${k}">${l.ch === " " ? "␣" : esc(l.ch)}</button>`).join("")}</div>
-        <div class="row" style="justify-content:center"><button class="btn sec" id="undo">↩︎ Zurück</button></div><div class="fb" id="fb"></div></div>`;
+        <div class="row" style="justify-content:center"><button class="btn sec" id="undo">↩︎ Zurück</button></div><div class="fb" id="fb"></div>${E.skipBtn()}</div>`;
       let built = [], errors = 0, locked = false;
+      E.reveal = () => { locked = true; $("#fb").className = "fb bad"; $("#fb").innerHTML = `Richtig wäre: <span style="color:var(--ink)">${esc(target)}</span>`; };
+      E.bindSkip(() => locked);
       const draw = () => { $("#built").textContent = built.map(k => letters[k].ch).join(""); };
       st.querySelectorAll(".tile").forEach(b => b.onclick = () => {
         if (locked) return;
         built.push(+b.dataset.k); b.classList.add("used"); draw();
         if (built.length === letters.length){
           const word = built.map(k => letters[k].ch).join("");
-          if (word === target){ locked = true; beep(true); award(errors ? .5 : 1); $("#fb").className = "fb good"; $("#fb").textContent = "Richtig! ✔"; speak(w.en); setTimeout(next, 1300); }
+          if (word === target){ locked = true; beep(true); award(errors ? .5 : 1); Game.correct(w, !errors); E.hideSkip(); $("#fb").className = "fb good"; $("#fb").textContent = "Richtig! ✔"; speak(w.en); setTimeout(next, 1300); }
           else {
-            errors++; beep(false); $("#built").classList.add("shake");
-            if (errors >= 2){ locked = true; $("#fb").className = "fb bad"; $("#fb").innerHTML = `Richtig wäre: <span style="color:var(--ink)">${esc(target)}</span>`; setTimeout(next, 2200); }
+            errors++; beep(false); $("#built").classList.add("shake"); if (errors === 1) Game.wrong(w);
+            if (errors >= 2){ locked = true; E.hideSkip(); $("#fb").className = "fb bad"; $("#fb").innerHTML = `Richtig wäre: <span style="color:var(--ink)">${esc(target)}</span>`; setTimeout(next, 2200); }
             else { $("#fb").className = "fb bad"; $("#fb").textContent = "Noch nicht richtig – probier es nochmal."; setTimeout(() => { built = []; draw(); $("#built").classList.remove("shake"); st.querySelectorAll(".tile").forEach(x => x.classList.remove("used")); }, 700); }
           }
         }
@@ -1426,52 +1550,71 @@ function gaps(){
    ========================================================= */
 function quiz(st, steps, exId){
   const total = steps.reduce((a, s) => a + (s.w || 1), 0);
-  const E = { got: 0, i: 0, done: 0, st };
+  const E = { got: 0, done: 0, st, queue: steps.map((s, i) => i), cur: -1, skipped: {}, reveal: null };
+  const word = () => (steps[E.cur] || {}).word || null;
   E.award = v => { E.got += v; setScore(E.got); };
-  E.next = () => { E.done += (steps[E.i].w || 1); E.i++; setProg(E.done, total); E.i < steps.length ? steps[E.i].run(E) : finish(exId, E.got, total); };
+  E.go = () => { if (!E.queue.length) return finish(exId, E.got, total); E.cur = E.queue.shift(); E.reveal = null; steps[E.cur].run(E); };
+  E.next = () => { E.done += (steps[E.cur].w || 1); setProg(E.done, total); E.go(); };
+  /* Überspringen: 1. Mal → Aufgabe kommt ans Ende; 2. Mal → Lösung zeigen, 0 Punkte */
+  E.skipBtn = () => `<button class="skipbtn" id="skip">${E.skipped[E.cur] ? "Lösung zeigen ⏭" : "Überspringen ⏭"}</button>`;
+  E.hideSkip = () => { const b = $("#skip"); if (b) b.remove(); };
+  E.bindSkip = isLocked => { const b = $("#skip"); if (b) b.onclick = () => { if (!isLocked()) E.skip(); }; };
+  E.skip = () => {
+    Game.miss();
+    if (!E.skipped[E.cur]){ E.skipped[E.cur] = true; E.queue.push(E.cur); Game.toast("⏭ Die Aufgabe kommt am Ende noch einmal."); E.go(); }
+    else { Game.wrong(word()); beep(false); E.hideSkip(); E.reveal && E.reveal(); setTimeout(E.next, 2200); }
+  };
   E.choice = (promptHTML, options, correct, after) => {
-    st.innerHTML = `<div class="task">${promptHTML}<div class="opts">${options.map((o, i) => `<button class="opt" data-i="${i}">${esc(o)}</button>`).join("")}</div><div class="fb" id="fb"></div></div>`;
+    st.innerHTML = `<div class="task">${promptHTML}<div class="opts">${options.map((o, i) => `<button class="opt" data-i="${i}">${esc(o)}</button>`).join("")}</div><div class="fb" id="fb"></div>${E.skipBtn()}</div>`;
     let tried = false, locked = false;
+    E.reveal = () => { locked = true; st.querySelectorAll(".opt").forEach(b => { if (options[b.dataset.i] === correct) b.classList.add("ok"); }); $("#fb").className = "fb bad"; $("#fb").textContent = "Das ist die richtige Lösung."; after && after(); };
+    E.bindSkip(() => locked);
     st.querySelectorAll(".opt").forEach(b => b.onclick = () => {
       if (locked) return;
       if (options[b.dataset.i] === correct){
-        locked = true; b.classList.add("ok"); beep(true); E.award(tried ? .5 : 1);
+        locked = true; E.hideSkip(); b.classList.add("ok"); beep(true); E.award(tried ? .5 : 1); Game.correct(word(), !tried);
         $("#fb").className = "fb good"; $("#fb").textContent = tried ? "Jetzt stimmt's! ✔" : "Richtig! ✔"; after && after(); setTimeout(E.next, 1400);
-      } else { tried = true; b.classList.add("no", "shake"); beep(false); $("#fb").className = "fb bad"; $("#fb").textContent = "Nicht ganz – versuch es noch einmal."; }
+      } else { if (!tried) Game.wrong(word()); tried = true; b.classList.add("no", "shake"); beep(false); $("#fb").className = "fb bad"; $("#fb").textContent = "Nicht ganz – versuch es noch einmal."; }
     });
   };
   E.typing = (promptHTML, target, hintHTML, onRight) => {
     st.innerHTML = `<div class="task">${promptHTML}${hintHTML || ""}<div style="margin-top:14px"><input class="typein" id="ti" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="Schreibe hier …" enterkeyhint="go"></div>
-      <div class="row" style="justify-content:center;margin-top:14px"><button class="btn" id="chk">Prüfen ✔</button></div><div class="fb" id="fb"></div></div>`;
+      <div class="row" style="justify-content:center;margin-top:14px"><button class="btn" id="chk">Prüfen ✔</button></div><div class="fb" id="fb"></div>${E.skipBtn()}</div>`;
     const ti = $("#ti"); ti.focus(); let tries = 0, locked = false, solvedAt = 0;
+    const showSolution = () => {
+      locked = true; ti.style.borderColor = "var(--verb)";
+      $("#fb").className = "fb bad"; $("#fb").innerHTML = `Richtig wäre: <span style="color:var(--ink)">${esc(target.split(/\s*\/\s*/)[0])}</span> ${sayBtn(target)}`;
+    };
+    E.reveal = () => { showSolution(); $("#chk").disabled = true; };
+    E.bindSkip(() => locked);
     const check = () => {
       if (locked || !ti.value.trim()) return;
       tries++;
       if (isRight(ti.value, target)){
-        locked = true; beep(true); E.award(tries === 1 ? 1 : .5); ti.style.borderColor = "var(--basis)";
+        locked = true; E.hideSkip(); beep(true); E.award(tries === 1 ? 1 : .5); Game.correct(word(), tries === 1); ti.style.borderColor = "var(--basis)";
         $("#fb").className = "fb good"; $("#fb").textContent = "Richtig! ✔"; onRight && onRight(); setTimeout(E.next, 1400);
       } else if (tries === 1){
+        Game.wrong(word());
         beep(false); ti.classList.add("shake"); setTimeout(() => ti.classList.remove("shake"), 400);
         const nr = nearly(ti.value, target);
         $("#fb").className = "fb " + (nr ? "meh" : "bad");
         $("#fb").textContent = nr ? "Fast! Prüfe die Schreibung noch einmal." : "Leider falsch – du hast noch einen Versuch.";
         ti.select();
       } else {
-        locked = true; beep(false); ti.style.borderColor = "var(--verb)";
-        $("#fb").className = "fb bad"; $("#fb").innerHTML = `Richtig wäre: <span style="color:var(--ink)">${esc(target.split(/\s*\/\s*/)[0])}</span> ${sayBtn(target)}`;
+        beep(false); E.hideSkip(); showSolution();
         $("#chk").textContent = "Weiter →"; $("#chk").onclick = E.next; solvedAt = Date.now();
       }
     };
     $("#chk").onclick = check;
     ti.onkeydown = e => { if (e.key !== "Enter") return; e.preventDefault(); if (solvedAt){ if (Date.now() - solvedAt > 800) E.next(); } else check(); };
   };
-  E.start = () => { if (steps.length) steps[0].run(E); };
+  E.start = () => E.go();
   return E;
 }
 const letterHint = t => `<div class="hint">${[...t].map((c, i) => i === 0 ? esc(c) : c === " " ? "&nbsp;&nbsp;" : "_").join(" ")}</div>`;
 const uniq = a => [...new Set(a)];
 function noTasks(title){
-  frame(title, "Für diese Auswahl gibt es hier leider keine passenden Aufgaben. Wähle eine andere Station oder „Alle Stations“.").insertAdjacentHTML("beforeend", '<button class="btn" onclick="menu()">Zurück zur Übersicht</button>');
+  frame(title, "Für diese Auswahl gibt es hier leider keine passenden Aufgaben. " + moreHint()).insertAdjacentHTML("beforeend", '<button class="btn" onclick="menu()">Zurück zur Übersicht</button>');
 }
 function roundRobin(lists, n){
   lists = lists.map(l => shuffle(l)).filter(l => l.length); const out = [];
@@ -1568,7 +1711,7 @@ function forms(){
   const lv = S.level, tasks = buildFormTasks(words(), lv);
   if (!tasks.length) return noTasks("🔁 Wortformen");
   const st = frame("🔁 Wortformen", "Verändere das Wort: Vergangenheit, he/she/it, Steigerung oder Adverb.", "Change the word into the right form.");
-  const steps = tasks.map((t, i) => ({ run: E => {
+  const steps = tasks.map((t, i) => ({ word: t.w, run: E => {
     const help = lv === "b" ? `<p class="muted" style="margin:2px 0">(${esc(t.w.de)})</p>` : "";
     let head, line;
     if (t.cat === "verb"){
@@ -1665,10 +1808,10 @@ function matchStep(pairs, title, showKind, showDe){
         beep(true); const c = cols[i % cols.length];
         [sel, b].forEach(x => { x.disabled = true; x.classList.remove("sel"); x.classList.add("placed"); x.style.background = c; x.style.borderColor = c; });
         speak(pairs[i].b);
-        if (!miss.has(i)) E.award(1);
+        if (!miss.has(i)){ E.award(1); Game.correct(null, true, 8); }
         $("#fb").className = "fb good"; $("#fb").textContent = `${pairs[i].a} ${KIND[pairs[i].kind].sym} ${pairs[i].b}  (${KIND[pairs[i].kind].lab})`;
         sel = null; if (--left === 0) setTimeout(E.next, 1300);
-      } else { beep(false); miss.add(i); b.classList.add("shake", "oops"); setTimeout(() => b.classList.remove("shake", "oops"), 400); }
+      } else { beep(false); Game.miss(); miss.add(i); b.classList.add("shake", "oops"); setTimeout(() => b.classList.remove("shake", "oops"), 400); }
     });
   }};
 }
@@ -1698,10 +1841,524 @@ function pairs(){
 }
 
 /* =========================================================
+   SPIELMECHANIK (Paket 1): XP, Serien, Tagesziel, Wochen-Serie, Abzeichen,
+   Fehlerwörter, Spielstand-Code für Leihgeräte, Spieler wechseln.
+   Alles wird nur auf diesem Gerät gespeichert. Der Spielstand-Code trägt
+   XP, Wochen-Serie und Abzeichen auf ein anderes Gerät.
+   ========================================================= */
+const DAY_GOAL = 100;
+const BADGES = [
+  ["start", "🚀", "Erste Übung", "Eine Übung beendet"],
+  ["xp100", "⚡", "100 XP", "100 XP gesammelt"],
+  ["xp500", "⚡", "500 XP", "500 XP gesammelt"],
+  ["xp1000", "💎", "1.000 XP", "1.000 XP gesammelt"],
+  ["xp2500", "👑", "2.500 XP", "2.500 XP gesammelt"],
+  ["xp5000", "🏆", "5.000 XP", "5.000 XP gesammelt"],
+  ["c5", "🔥", "5er-Serie", "5 richtige Antworten am Stück"],
+  ["c10", "🔥", "10er-Serie", "10 richtige Antworten am Stück"],
+  ["c20", "☄️", "20er-Serie", "20 richtige Antworten am Stück"],
+  ["perfect", "🎯", "Perfekt", "100 % in einer Übung"],
+  ["goal", "✅", "Tagesziel", DAY_GOAL + " XP an einem Tag"],
+  ["w2", "📅", "2 Wochen", "2 Wochen hintereinander geübt"],
+  ["w4", "🗓️", "4 Wochen", "4 Wochen hintereinander geübt"],
+  ["fix10", "🩹", "Fehler-Fixer", "10 Fehlerwörter verbessert"],
+  ["fix50", "🛠️", "Fehler-Profi", "50 Fehlerwörter verbessert"],
+  ["all", "🌈", "Allrounder", "Alle Übungen einer Auswahl gemacht"]
+];
+const Game = (() => {
+  const KEY = "vq_profile", SALT = "VQ6-OrangeLine2";
+  const B32 = "0123456789ABCDEFGHJKMNPQRSTVWXYZ";
+  const fresh = () => ({ xp: 0, todayXP: 0, today: "", todayRuns: {}, weekStreak: 0, lastWeek: -1, badges: [], repaired: 0, mistakes: {} });
+  let P = Object.assign(fresh(), store.get(KEY, {}));
+  let combo = 0, sessionXP = 0, mult = 1, newBadges = [];
+  const save = () => store.set(KEY, P);
+  const todayStr = () => { const d = new Date(); return d.getFullYear() + "-" + (d.getMonth() + 1) + "-" + d.getDate(); };
+  const weekIdx = () => { const d = new Date(); const start = new Date(2026, 0, 5); return Math.max(0, Math.floor((d - start) / 604800000)); };
+  const wkey = w => norm(w.en) + "|" + norm(w.de);
+  function rollDay(){ if (P.today !== todayStr()){ P.today = todayStr(); P.todayXP = 0; P.todayRuns = {}; } }
+  function toast(html){
+    const t = document.createElement("div"); t.className = "gtoast"; t.innerHTML = html; document.body.appendChild(t);
+    setTimeout(() => t.classList.add("out"), 1700); setTimeout(() => t.remove(), 2200);
+  }
+  function unlock(id){
+    if (P.badges.includes(id)) return;
+    P.badges.push(id); newBadges.push(id);
+    const b = BADGES.find(x => x[0] === id); if (b) toast(`🏅 Neues Abzeichen: <b>${b[1]} ${b[2]}</b>`);
+  }
+  function checkBadges(){
+    [[100, "xp100"], [500, "xp500"], [1000, "xp1000"], [2500, "xp2500"], [5000, "xp5000"]].forEach(([n, id]) => { if (P.xp >= n) unlock(id); });
+    if (P.todayXP >= DAY_GOAL) unlock("goal");
+    if (P.weekStreak >= 2) unlock("w2"); if (P.weekStreak >= 4) unlock("w4");
+    if (P.repaired >= 10) unlock("fix10"); if (P.repaired >= 50) unlock("fix50");
+  }
+  function add(n){
+    rollDay();
+    n = Math.max(1, Math.round(n * mult));
+    const before = P.todayXP;
+    P.xp += n; P.todayXP += n; sessionXP += n;
+    const wk = weekIdx();
+    if (P.lastWeek !== wk){ P.weekStreak = (P.lastWeek === wk - 1) ? P.weekStreak + 1 : 1; P.lastWeek = wk; }
+    if (before < DAY_GOAL && P.todayXP >= DAY_GOAL) toast("✅ Tagesziel erreicht! Stark!");
+    checkBadges(); save(); renderXP(true);
+  }
+  /* richtige Antwort: base XP beim ersten Versuch, halb beim zweiten; Serienbonus alle 5 */
+  function correct(word, first = true, base = 10){
+    combo++;
+    if (word && first){
+      const k = wkey(word), m = P.mistakes[k];
+      if (m){ m.n--; if (m.n <= 0){ delete P.mistakes[k]; P.repaired++; } }
+    }
+    let pts = first ? base : Math.ceil(base / 2);
+    if (combo % 5 === 0){ pts += 10; toast(`🔥 ${combo}er-Serie! +10 XP`); }
+    if (combo >= 5) unlock("c5"); if (combo >= 10) unlock("c10"); if (combo >= 20) unlock("c20");
+    add(pts);
+  }
+  /* falsche Antwort: Serie endet, Wort kommt auf die Fehlerliste */
+  function wrong(word){
+    combo = 0;
+    if (!word) return;
+    const k = wkey(word); const m = P.mistakes[k] || (P.mistakes[k] = { n: 0, t: 0 });
+    m.n = Math.min(m.n + 1, 3); m.t = Date.now();
+    const keys = Object.keys(P.mistakes);
+    if (keys.length > 300){ keys.sort((a, b) => P.mistakes[a].t - P.mistakes[b].t).slice(0, keys.length - 300).forEach(x => delete P.mistakes[x]); }
+    save();
+  }
+  function miss(){ combo = 0; }
+  /* Beginn einer Übung: wer dieselbe Übung heute schon 3× gemacht hat, bekommt halbe XP */
+  function startEx(id){
+    rollDay(); combo = 0; sessionXP = 0; newBadges = [];
+    mult = (P.todayRuns[resKey(id)] || 0) >= 3 ? 0.5 : 1;
+  }
+  function finishEx(ex, pct){
+    rollDay();
+    if (pct >= 70) add(10);
+    if (pct >= 100){ add(10); unlock("perfect"); }
+    unlock("start");
+    P.todayRuns[resKey(ex)] = (P.todayRuns[resKey(ex)] || 0) + 1;
+    const main = EXERCISES.filter(e => !e.extra && exAvailable(e.id));
+    if (main.length >= 4 && main.every(e => RESULTS[resKey(e.id)])) unlock("all");
+    checkBadges(); save(); renderXP();
+  }
+  /* ---------- Spielstand-Code: XP (20 Bit), Wochen-Serie (7), Woche (12), Abzeichen (16), Prüfsumme (20) ---------- */
+  function fnv(s){ let h = 0x811c9dc5; for (const c of s){ h ^= c.charCodeAt(0); h = Math.imul(h, 0x01000193) >>> 0; } return h; }
+  function code(){
+    const bits = BADGES.reduce((a, b, i) => a | (P.badges.includes(b[0]) ? (1 << i) : 0), 0);
+    const lw = Math.max(0, P.lastWeek);
+    const payload = BigInt(Math.min(P.xp, 1048575)) | (BigInt(Math.min(P.weekStreak, 127)) << 20n) | (BigInt(lw & 4095) << 27n) | (BigInt(bits) << 39n);
+    const chk = BigInt(fnv(SALT + payload.toString()) & 0xFFFFF);
+    let v = (payload << 20n) | chk, s = "";
+    for (let i = 0; i < 15; i++){ s = B32[Number(v & 31n)] + s; v >>= 5n; }
+    return s.slice(0, 5) + "-" + s.slice(5, 10) + "-" + s.slice(10);
+  }
+  function decode(str){
+    const c = String(str).toUpperCase().replace(/O/g, "0").replace(/[IL]/g, "1").replace(/[^0-9A-Z]/g, "");
+    if (c.length !== 15 || [...c].some(ch => !B32.includes(ch))) return null;
+    let v = 0n; for (const ch of c) v = (v << 5n) | BigInt(B32.indexOf(ch));
+    const chk = v & 0xFFFFFn, payload = v >> 20n;
+    if (BigInt(fnv(SALT + payload.toString()) & 0xFFFFF) !== chk) return null;
+    const bits = Number((payload >> 39n) & 0xFFFFn);
+    return { xp: Number(payload & 0xFFFFFn), weekStreak: Number((payload >> 20n) & 127n), lastWeek: Number((payload >> 27n) & 4095n),
+             badges: BADGES.filter((b, i) => bits & (1 << i)).map(b => b[0]) };
+  }
+  function load(str){
+    const d = decode(str); if (!d) return false;
+    P.xp = d.xp; P.weekStreak = d.weekStreak; P.lastWeek = d.lastWeek;
+    P.badges = [...new Set([...P.badges, ...d.badges])];
+    save(); renderXP(); return true;
+  }
+  function reset(){ P = fresh(); save(); combo = 0; sessionXP = 0; mult = 1; renderXP(); }
+  function mistakeWords(){ return words().filter(w => P.mistakes[wkey(w)]).sort((a, b) => P.mistakes[wkey(b)].n - P.mistakes[wkey(a)].n).slice(0, 10); }
+  function resultHTML(){
+    rollDay();
+    const nb = newBadges.map(id => BADGES.find(b => b[0] === id)).filter(Boolean);
+    return `<div class="xpres">⚡ <b>+${sessionXP} XP</b> in dieser Übung · Tagesziel ${Math.min(P.todayXP, DAY_GOAL)}/${DAY_GOAL}
+      ${mult < 1 ? '<br><small>Halbe XP: Diese Übung hast du heute schon oft gemacht. Probier eine andere!</small>' : ""}
+      ${nb.length ? `<div class="newbadges">${nb.map(b => `<span class="bdg on">${b[1]} ${b[2]}</span>`).join("")}</div>` : ""}</div>
+      <div class="codeline">💾 Spielstand-Code: <b class="code">${code()}</b><br><small>Auf einem Leihgerät? Schreib den Code in dein Heft und gib ihn beim nächsten Mal unter ⚡ ein.</small></div>`;
+  }
+  /* ---------- Fortschritt-Karte auf der Startseite ---------- */
+  const XPSTEPS = [[100, "xp100"], [500, "xp500"], [1000, "xp1000"], [2500, "xp2500"], [5000, "xp5000"]];
+  function homeHTML(){
+    rollDay();
+    const pct = Math.min(100, Math.round(P.todayXP / DAY_GOAL * 100));
+    const nxt = XPSTEPS.find(([n]) => P.xp < n);
+    const nb = nxt && BADGES.find(b => b[0] === nxt[1]);
+    const nm = Object.keys(P.mistakes).length;
+    return `<div class="card pcard" id="pcard">
+      <div class="phead">
+        <div class="pxp"><b>⚡ ${P.xp}</b><small>XP gesamt</small></div>
+        <div class="pgoal"><div><b>Tagesziel</b> ${Math.min(P.todayXP, DAY_GOAL)}/${DAY_GOAL} XP ${pct >= 100 ? "✅" : ""}</div><div class="progress"><i style="width:${pct}%"></i></div>
+          ${nb ? `<small>Nächstes Abzeichen: ${nb[1]} ${nb[2]} – noch ${nxt[0] - P.xp} XP</small>` : ""}</div>
+        <div class="pxp"><b>🔥 ${P.weekStreak}</b><small>${P.weekStreak === 1 ? "Woche" : "Wochen"} in Folge</small></div>
+        <div class="pxp"><b>🎯 ${nm}</b><small>Fehlerwörter</small></div>
+      </div>
+      <div class="pbrow"><span class="plab">Abzeichen ${P.badges.length}/${BADGES.length}</span>
+        ${BADGES.map((b, i) => `<button class="pb ${P.badges.includes(b[0]) ? "on" : ""}" onclick="Game.badgeInfo(${i})" aria-label="${esc(b[2])}">${b[1]}</button>`).join("")}</div>
+      <div class="pcode">💾 Dein Spielstand-Code: <b class="code">${code()}</b>
+        <span class="spacer"></span>
+        <button class="linkbtn" onclick="const r=document.getElementById('hcode');r.hidden=!r.hidden;if(!r.hidden)document.getElementById('hcodeIn').focus()">Code eingeben</button>
+        <button class="linkbtn" onclick="progressQR()">📤 Fortschritt an Lehrkraft</button>
+        <button class="linkbtn" onclick="Game.switchPlayer(this)">👋 Spieler wechseln</button></div>
+      <div id="hcode" class="row" hidden style="margin-top:8px">
+        <input id="hcodeIn" class="typein codein" placeholder="XXXXX-XXXXX-XXXXX" autocomplete="off" autocapitalize="characters" autocorrect="off" spellcheck="false"
+          onkeydown="if(event.key==='Enter')Game.loadFrom(this,document.getElementById('hcodeMsg'))">
+        <button class="btn teal" onclick="Game.loadFrom(document.getElementById('hcodeIn'),document.getElementById('hcodeMsg'))">Code laden</button>
+        <span id="hcodeMsg" class="muted" style="font-size:14px"></span></div>
+      ${P.xp === 0 ? '<p class="muted" style="font-size:14px;margin:8px 0 0">Neu hier? Einfach loslegen. Wenn du schon gespielt hast, tippe auf „Code eingeben“.</p>' : ""}
+    </div>`;
+  }
+  function badgeInfo(i){
+    const b = BADGES[i]; const on = P.badges.includes(b[0]);
+    toast(`${b[1]} <b>${b[2]}</b><br><small>${b[3]}${on ? " – geschafft! ✔" : " – noch nicht geschafft"}</small>`);
+  }
+  function loadFrom(inp, msg){
+    if (load(inp.value)){ msg.textContent = "✔ Spielstand geladen!"; toast("✔ Spielstand geladen!"); setTimeout(() => { if ($("#unitSel")) home(); if ($("#profileModal").classList.contains("show")) openProfile(); }, 700); return true; }
+    msg.textContent = "✘ Dieser Code stimmt nicht. Prüfe jedes Zeichen genau."; return false;
+  }
+  function switchPlayer(btn){
+    /* Sicherheitsfrage: zweites Tippen innerhalb von 5 Sekunden */
+    if (!btn.dataset.armed || Date.now() - btn.dataset.armed > 5000){
+      if (!btn.dataset.label) btn.dataset.label = btn.textContent;
+      btn.dataset.armed = Date.now(); btn.textContent = "Code notiert? Nochmal tippen";
+      setTimeout(() => { if (btn.isConnected && Date.now() - btn.dataset.armed > 4900) btn.textContent = btn.dataset.label; }, 5000); return;
+    }
+    reset(); RESULTS = {}; store.set("vq_results", RESULTS); store.set("vq_test", null);
+    S.name = ""; store.set("vq_name", ""); const ni = $("#nameIn"); if (ni) ni.value = "";
+    $("#profileModal").classList.remove("show"); home(); toast("👋 Bereit für den nächsten Spieler!");
+  }
+  /* XP-Chip: auf der Startseite zur Fortschritt-Karte springen, sonst Fenster öffnen */
+  function chip(){
+    const pc = $("#pcard");
+    if (pc && $("#unitSel")){ pc.scrollIntoView({ behavior: "smooth", block: "start" }); pc.classList.remove("flash"); void pc.offsetWidth; pc.classList.add("flash"); }
+    else openProfile();
+  }
+  function openProfile(focusCode){
+    rollDay();
+    const m = $("#profileModal"); m.classList.add("show");
+    const nm = Object.keys(P.mistakes).length;
+    $("#profileBody").innerHTML = `
+      <div class="pstats">
+        <div><b>${P.xp}</b><small>XP gesamt</small></div>
+        <div><b>${Math.min(P.todayXP, DAY_GOAL)}/${DAY_GOAL}</b><small>Tagesziel</small></div>
+        <div><b>${P.weekStreak}</b><small>Wochen in Folge</small></div>
+        <div><b>${nm}</b><small>Fehlerwörter</small></div>
+      </div>
+      <h3>💾 Spielstand-Code</h3>
+      <p class="muted" style="font-size:14px;margin:0 0 6px">Auf einem Leihgerät: Code ins Heft schreiben und beim nächsten Mal hier eingeben. Er speichert XP, Wochen-Serie und Abzeichen.</p>
+      <div class="codebox"><b class="code">${code()}</b></div>
+      <div class="row" style="margin-top:10px"><input id="codeIn" class="typein codein" placeholder="XXXXX-XXXXX-XXXXX" autocomplete="off" autocapitalize="characters" autocorrect="off" spellcheck="false">
+        <button class="btn teal" id="codeLoad">Code laden</button></div>
+      <p id="codeMsg" class="muted" style="min-height:22px;margin:6px 0"></p>
+      <div class="row" style="margin-top:6px"><button class="btn sec" id="switchBtn">👋 Spieler wechseln</button>
+        <span class="muted" style="font-size:13px">Löscht Name, XP und Ergebnisse auf diesem Gerät, damit der Nächste neu starten kann.</span>
+        <div class="spacer"></div><button class="btn" onclick="$('#profileModal').classList.remove('show')">Schließen</button></div>
+      <h3>Abzeichen (${P.badges.length}/${BADGES.length})</h3>
+      <div class="bgrid">${BADGES.map(b => `<div class="bdg ${P.badges.includes(b[0]) ? "on" : ""}" title="${esc(b[3])}"><span>${b[1]}</span><b>${esc(b[2])}</b><small>${esc(b[3])}</small></div>`).join("")}</div>`;
+    $("#codeLoad").onclick = () => loadFrom($("#codeIn"), $("#codeMsg"));
+    $("#codeIn").onkeydown = e => { if (e.key === "Enter") $("#codeLoad").click(); };
+    $("#switchBtn").onclick = () => switchPlayer($("#switchBtn"));
+    if (focusCode) setTimeout(() => $("#codeIn").focus(), 50);
+  }
+  return { correct, wrong, miss, startEx, finishEx, resultHTML, homeHTML, openProfile, badgeInfo, loadFrom, switchPlayer, chip, mistakeWords, code, decode, load, reset, toast,
+           get xp(){ return P.xp; }, get weekStreak(){ return P.weekStreak; }, get profile(){ return P; } };
+})();
+function renderXP(pulse){
+  const e = $("#xp"); if (!e) return;
+  e.innerHTML = "⚡ " + Game.xp + " XP" + (Game.weekStreak > 1 ? " · 🔥" + Game.weekStreak : "");
+  if (pulse){ e.classList.remove("pulse"); void e.offsetWidth; e.classList.add("pulse"); }
+}
+
+/* =========================================================
+   TEST-GENERATOR (identisch in Schüler-App und Lehrer-App)
+   Ein Test-Code enthält die Auswahl und eine Zufallszahl. Daraus entsteht
+   auf jedem Gerät genau derselbe Test, nur die Reihenfolge ist pro Kind gemischt.
+   ========================================================= */
+const TEST_COUNTS = [10, 15, 20, 25, 30, 40, 50, 60];
+const TEST_TYPES = [["E", "Englisch → Deutsch", "Bedeutung auswählen"], ["D", "Deutsch → Englisch", "Wort schreiben bzw. auswählen"],
+                    ["G", "Lückensatz", "Wort im Satz ergänzen"], ["F", "Wortformen", "Verbformen, Steigerung, Adverbien"]];
+const TB32 = "0123456789ABCDEFGHJKMNPQRSTVWXYZ";
+function tfnv(s){ let h = 0x811c9dc5; for (const c of s){ h ^= c.charCodeAt(0); h = Math.imul(h, 0x01000193) >>> 0; } return h; }
+/* cfg = { unit: Index, st: Stations-Bitmaske (0 = alle), lv: "b"|"1"|"2", core, cnt: Index in TEST_COUNTS, types: Bitmaske,
+   g: Grammatik-Themen-Bitmaske, sol: Lösungen nach Abgabe zeigen, seed (0–8191) } */
+function testEncode(cfg, salt){
+  let v = 1n;
+  [[cfg.unit, 5], [cfg.st, 10], [["b", "1", "2"].indexOf(cfg.lv), 2], [cfg.core ? 1 : 0, 1], [cfg.cnt, 3], [cfg.types, 4], [cfg.g, 9], [cfg.sol ? 1 : 0, 1], [cfg.seed, 13]]
+    .forEach(([x, b]) => { v = (v << BigInt(b)) | BigInt(x & ((1 << b) - 1)); });
+  let x = (v << 10n) | BigInt(tfnv(salt + v.toString()) & 1023), s = "";
+  for (let i = 0; i < 12; i++){ s = TB32[Number(x & 31n)] + s; x >>= 5n; }
+  return s.slice(0, 4) + "-" + s.slice(4, 8) + "-" + s.slice(8);
+}
+function testDecode(str, salt){
+  const c = String(str || "").toUpperCase().replace(/O/g, "0").replace(/[IL]/g, "1").replace(/[^0-9A-Z]/g, "");
+  if (c.length !== 12 || [...c].some(ch => !TB32.includes(ch))) return null;
+  let x = 0n; for (const ch of c) x = (x << 5n) | BigInt(TB32.indexOf(ch));
+  const v = x >> 10n;
+  if (BigInt(tfnv(salt + v.toString()) & 1023) !== (x & 1023n)) return null;
+  let r = v; const take = b => { const out = Number(r & ((1n << BigInt(b)) - 1n)); r >>= BigInt(b); return out; };
+  const seed = take(13), sol = take(1), g = take(9), types = take(4), cnt = take(3), core = take(1), lvi = take(2), st = take(10), unit = take(5), ver = take(2);
+  if (ver !== 1 || lvi > 2 || !BUILTIN.units[unit] || (!types && !g)) return null;
+  return { unit, st, lv: ["b", "1", "2"][lvi], core: !!core, cnt, types, g, sol: !!sol, seed, code: c.slice(0, 4) + "-" + c.slice(4, 8) + "-" + c.slice(8) };
+}
+const testRng = seed => () => { seed |= 0; seed = seed + 0x6D2B79F5 | 0; let t = Math.imul(seed ^ seed >>> 15, 1 | seed); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; };
+function testStations(cfg){ const u = BUILTIN.units[cfg.unit]; return cfg.st ? u.stations.filter((s, i) => cfg.st & (1 << i)) : u.stations; }
+function testWords(cfg){
+  const seen = new Set();
+  return testStations(cfg).flatMap(s => s.words || []).filter(w => !cfg.core || w.core)
+    .filter(w => { const k = w.en + "|" + w.de; if (seen.has(k)) return false; seen.add(k); return true; });
+}
+const testGram = cfg => (typeof GRAM === "undefined" ? [] : GRAM).filter(x => cfg.g & (1 << Object.keys(GTOPICS).indexOf(x.topic)) && x.lv.includes(cfg.lv));
+function testInfo(cfg){
+  const u = BUILTIN.units[cfg.unit];
+  return { unit: u.name, stations: cfg.st ? testStations(cfg).map(s => s.name).join(" + ") : "Alle Stations",
+    level: { b: "Basis", 1: "★", 2: "★★" }[cfg.lv], core: cfg.core, count: TEST_COUNTS[cfg.cnt],
+    types: TEST_TYPES.filter((t, i) => cfg.types & (1 << i)).map(t => t[1]).concat(cfg.g ? ["Grammatik"] : []) };
+}
+function genTest(cfg){
+  const oldRandom = Math.random; Math.random = testRng(cfg.seed * 7919 + cfg.unit * 131 + 17);
+  try {
+    const lv = cfg.lv, ws = testWords(cfg), N = TEST_COUNTS[cfg.cnt];
+    const nOpt = lv === "b" ? 3 : 4;
+    const sane = s => String(s).replace(/[|^~]/g, "/");
+    const pickOther = (w, n, f) => {
+      const out = [], seen = new Set([norm(f(w))]);
+      for (const x of shuffle(ws.filter(x => x !== w)).sort((a, b) => (b.type === w.type) - (a.type === w.type))){
+        const k = norm(f(x)); if (!k || seen.has(k)) continue; seen.add(k); out.push(f(x)); if (out.length >= n) break;
+      }
+      return out;
+    };
+    const mcOpts = (sol, wrong) => { const seen = new Set([norm(sol)]); const w = wrong.filter(x => { const k = norm(x); if (!k || seen.has(k)) return false; seen.add(k); return true; }); return shuffle([sol, ...w.slice(0, nOpt - 1)]); };
+    const make = {
+      E: w => ({ t: "E", w, key: w.en, sol: w.de, mc: true, opts: mcOpts(w.de, pickOther(w, nOpt + 2, x => x.de)),
+        html: `<p class="muted">Was bedeutet das Wort?</p><div class="prompt">${esc(w.en)}</div>` }),
+      D: w => { const s = firstVariant(w.en), mc = lv === "b";
+        return { t: "D", w, key: w.en, sol: s, target: w.en, mc, opts: mc ? mcOpts(s, pickOther(w, nOpt + 2, x => firstVariant(x.en))) : null,
+          html: `<p class="muted">Wie heißt das auf Englisch?</p><div class="prompt">${esc(w.de)}</div>${lv === "1" ? letterHint(baseForm(w.en)) : ""}` }; },
+      G: w => { const g = gapOf(w); const mc = lv !== "2";
+        return { t: "G", w, key: w.en, sol: g.answer, target: g.answer, mc,
+          opts: mc ? mcOpts(g.answer, pickOther(w, nOpt + 3, x => gapOf(x)?.answer || baseForm(x.en))) : null,
+          html: `<p class="muted">Welches Wort fehlt?</p><div class="sent">${esc(plain(g.before))}<span class="gap">&nbsp;</span>${esc(plain(g.after))}</div><p class="muted">(${esc(w.de)})</p>` }; },
+      F: t => { const mc = lv !== "2"; let head;
+        if (t.cat === "verb"){ const F = VFORM[t.k]; head = `<p class="muted">${F.lab}</p><div class="prompt">${esc(t.base)}</div><div class="sent">${esc(F.frame).replace("___", '<span class="gap">&nbsp;</span>')}</div>`; }
+        else if (t.cat === "comp") head = `<p class="muted">Steigerung: Komparativ (… als)</p><div class="prompt">${esc(t.base)}</div><div class="sent"><span class="gap">&nbsp;</span> than …</div>`;
+        else if (t.cat === "sup") head = `<p class="muted">Steigerung: Superlativ (am …sten)</p><div class="prompt">${esc(t.base)}</div><div class="sent">the <span class="gap">&nbsp;</span></div>`;
+        else if (t.cat === "adv") head = `<p class="muted">Bilde das Adverb.</p><div class="prompt">${esc(t.base)}</div><div class="sent">she does it <span class="gap">&nbsp;</span></div>`;
+        else head = `<p class="muted">Setze das Wort in der richtigen Form ein.</p><div class="sent">${esc(plain(t.g.before))}<span class="gap">&nbsp;</span>${esc(plain(t.g.after))}</div><p class="muted">(${esc(t.base)})</p>`;
+        return { t: "F", w: t.w, key: t.base, sol: t.ans, target: t.ans, mc, opts: mc ? mcOpts(t.ans, wrongForms(t)) : null, html: head }; },
+      R: g => { const id = g.s.startsWith("!"), sent = id ? g.s.slice(1) : g.s, first = g.ans.split(/\s*\/\s*/)[0];
+        if (id) return { t: "R", key: sent, sol: g.ans, mc: true, opts: ["Aktiv", "Passiv"], html: `<p class="muted">Ist dieser Satz im Aktiv oder im Passiv?</p><div class="sent">${esc(sent)}</div>` };
+        const parts = sent.split("___"), mc = lv !== "2";
+        return { t: "R", key: sent, sol: first, target: g.ans, mc, opts: mc ? mcOpts(first, shuffle(g.wrong)) : null,
+          html: `<p class="muted">Setze die richtige Form ein.</p><div class="sent">${esc(parts[0])}<span class="gap">&nbsp;</span>${esc(parts[1] || "")}</div>` }; }
+    };
+    const pools = [];
+    if (cfg.types & 1) pools.push(["E", shuffle(ws)]);
+    if (cfg.types & 2) pools.push(["D", shuffle(ws)]);
+    if (cfg.types & 4) pools.push(["G", shuffle(ws.filter(w => gapOf(w)))]);
+    if (cfg.types & 8) pools.push(["F", shuffle(buildFormTasks(ws, lv))]);
+    if (cfg.g) pools.push(["R", shuffle(testGram(cfg))]);
+    const items = [], used = new Set(), wk = w => w.en + "|" + w.de;
+    let progress = true;
+    while (items.length < N && progress){
+      progress = false;
+      for (const [t, pool] of pools){
+        if (items.length >= N) break;
+        while (pool.length){
+          const x = pool.shift(), w = t === "F" ? x.w : t === "R" ? null : x;
+          if (w && used.has(wk(w))) continue;
+          if (w) used.add(wk(w));
+          const it = make[t](x); if (it.mc && it.opts.length < 2) continue;
+          it.key = sane(it.key); it.sol = sane(it.sol); delete it.w;
+          items.push(it); progress = true; break;
+        }
+      }
+    }
+    return items;
+  } finally { Math.random = oldRandom; }
+}
+/* Bewertung: Auswahl 1/0 Punkte; Schreiben: richtig 1, ein Buchstabe falsch (ab 5 Buchstaben) ½, sonst 0 */
+function testScore(it, ans){
+  if (ans == null || !String(ans).trim()) return 0;
+  if (it.mc) return norm(ans) === norm(it.sol) ? 1 : 0;
+  if (isRight(ans, it.target)) return 1;
+  const long = variants(it.target).some(v => v.length >= 5);
+  return long && nearly(ans, it.target) ? 0.5 : 0;
+}
+/* Ergebnis-Text für den QR-Code */
+function testPayload(r, salt){
+  /* Ein QR-Code fasst nur begrenzt viel: Texte werden notfalls gekürzt, im Extremfall nur die ersten Fehler gelistet */
+  const cut = (s, n) => String(s ?? "").replace(/[|^~\n\r]/g, "/").slice(0, n);
+  const bytes = s => new TextEncoder().encode(s).length, MAX = 900;
+  const head = ["VT1", r.code, cut(r.name, 30), r.score * 2, r.max * 2, r.n, r.leaves, r.mins, r.start.toString(36)].join("|");
+  let recs = [];
+  for (const [k, so, an] of [[60, 30, 24], [40, 24, 16], [28, 18, 12], [20, 14, 8]]){
+    recs = r.wrong.map(x => [x.t, cut(x.key, k), cut(x.sol, so), cut(x.ans, an), x.p === 0.5 ? 1 : 0].join("~"));
+    if (bytes(head + recs.join("^")) <= MAX) break;
+  }
+  let more = 0;
+  while (recs.length && bytes(head + recs.join("^")) > MAX - 8){ recs.pop(); more++; }
+  if (more) recs.push("+~" + more);
+  const body = head + "|" + recs.join("^");
+  return body + "|" + (tfnv(salt + body) >>> 0).toString(36);
+}
+function testParse(txt, salt){
+  const i = txt.lastIndexOf("|"); if (i < 0) return null;
+  const body = txt.slice(0, i);
+  if ((tfnv(salt + body) >>> 0).toString(36) !== txt.slice(i + 1)) return null;
+  const f = body.split("|"); if (f[0] !== "VT1" || f.length !== 10) return null;
+  return { code: f[1], name: f[2], score: +f[3] / 2, max: +f[4] / 2, n: +f[5], leaves: +f[6], mins: +f[7], start: parseInt(f[8], 36),
+    more: f[9] && /(^|\^)\+~\d+$/.test(f[9]) ? +f[9].split("+~").pop() : 0,
+    wrong: f[9] ? f[9].split("^").filter(x => !x.startsWith("+~")).map(x => { const [t, key, sol, ans, h] = x.split("~"); return { t, key, sol, ans, p: h === "1" ? 0.5 : 0 }; }) : [] };
+}
+
+/* =========================================================
+   TEST-MODUS (Schüler-Seite): Test-Code eingeben, ohne Hilfen bearbeiten,
+   Ergebnis als QR-Code für die Lehr-App. Auch der Übungsfortschritt
+   kann als QR-Code gezeigt werden.
+   ========================================================= */
+const TSALT = "VT-OL2", PSALT = "VP-OL2", TKEY = "vq_test";
+const minutesNow = () => Math.floor((Date.now() - Date.UTC(2026, 0, 1)) / 60000);
+function qrSVG(text){
+  const q = qrcode(0, "L"); q.addData(text, "Byte"); q.make();
+  return q.createSvgTag({ cellSize: 4, margin: 3, scalable: true });
+}
+function showQR(title, text, note){
+  const m = $("#qrModal");
+  $("#qrBody").innerHTML = `<h2>${title}</h2><div class="qrbox">${qrSVG(text)}</div><p class="muted" style="text-align:center">${note || ""}</p>
+    <div class="row" style="justify-content:flex-end"><button class="btn" onclick="$('#qrModal').classList.remove('show')">Schließen</button></div>`;
+  m.classList.add("show");
+}
+/* ---------- Fortschritt an die Lehrkraft ---------- */
+function progressQR(){
+  if (!S.name){ Game.toast("✏️ Trag zuerst oben deinen Vornamen ein."); const n = $("#nameIn"); if (n) n.focus(); return; }
+  const P = Game.profile, cut = (s, n) => String(s).replace(/[|^~\n]/g, "/").slice(0, n);
+  const orig = new Map(); BUILTIN.units.forEach(u => u.stations.forEach(s => (s.words || []).forEach(w => orig.set(norm(w.en) + "|" + norm(w.de), w))));
+  const mis = Object.entries(P.mistakes).sort((a, b) => b[1].n - a[1].n).slice(0, 12)
+    .map(([k]) => { const w = orig.get(k) || { en: k.split("|")[0], de: k.split("|")[1] || "" }; return cut(w.en, 30) + "~" + cut(w.de, 30); }).join("^");
+  const body = ["VP1", "OL2", cut(S.name, 30), P.xp, P.weekStreak, P.badges.length, Object.keys(P.mistakes).length, P.repaired || 0, minutesNow().toString(36), mis].join("|");
+  showQR("📤 Mein Fortschritt", body + "|" + (tfnv(PSALT + body) >>> 0).toString(36), `${esc(S.name)} · ⚡ ${P.xp} XP · ${P.badges.length} Abzeichen<br>Zeige diesen Code deiner Lehrkraft zum Scannen.`);
+}
+/* ---------- Test ---------- */
+let TST = null;        /* laufender Test: { cfg, items, att } */
+function testHome(prefill, msg){
+  const att = store.get(TKEY, null);
+  app.innerHTML = `
+    <div class="row"><button class="btn sec" onclick="home()">← Zurück</button></div>
+    <h1 style="margin-top:16px">📝 Test schreiben</h1>
+    <div class="card testcard">
+      <label class="tlab">Dein Vorname<input id="tName" class="typein" maxlength="30" value="${esc(S.name)}" autocomplete="off" autocorrect="off" spellcheck="false"></label>
+      <label class="tlab">Test-Code von deiner Lehrkraft<input id="tCode" class="typein codein" placeholder="XXXX-XXXX-XXXX" value="${esc(prefill || "")}" autocomplete="off" autocapitalize="characters" autocorrect="off" spellcheck="false"></label>
+      <div class="row" style="margin-top:14px"><button class="btn big" id="tGo">Weiter →</button><span id="tMsg" class="muted">${msg || ""}</span></div>
+      ${att && att.done ? `<p style="margin:14px 0 0"><button class="linkbtn" onclick="testResult()">📄 Mein letztes Testergebnis zeigen</button></p>` : ""}
+    </div>`;
+  const go = () => {
+    const name = $("#tName").value.trim();
+    if (!name){ $("#tMsg").textContent = "✏️ Bitte gib deinen Vornamen ein."; $("#tName").focus(); return; }
+    const cfg = testDecode($("#tCode").value, TSALT);
+    if (!cfg){ $("#tMsg").textContent = "✘ Dieser Test-Code stimmt nicht. Prüfe jedes Zeichen."; return; }
+    S.name = name; store.set("vq_name", name); const ni = $("#nameIn"); if (ni) ni.value = name;
+    testIntro(cfg);
+  };
+  $("#tGo").onclick = go;
+  ["#tName", "#tCode"].forEach(s => $(s).onkeydown = e => { if (e.key === "Enter") go(); });
+  (prefill ? $("#tName") : $("#tCode")).focus();
+}
+function testIntro(cfg){
+  const att = store.get(TKEY, null);
+  if (att && att.code === cfg.code && norm(att.name) === norm(S.name)){
+    if (att.done) return testResult();
+    return testRun(cfg);           /* angefangener Test wird fortgesetzt */
+  }
+  const items = genTest(cfg), I = testInfo(cfg);
+  const other = att && (att.code !== cfg.code || norm(att.name) !== norm(S.name))
+    ? `<p class="note">⚠️ Auf diesem Gerät ist noch ein Test von <b>${esc(att.name)}</b> gespeichert${att.done ? "" : " (nicht fertig)"}. Wenn du beginnst, wird er gelöscht. Hat deine Lehrkraft ihn schon gescannt?</p>` : "";
+  if (!items.length){ return testHome(cfg.code, "Für diesen Code gibt es keine Aufgaben. Frag deine Lehrkraft."); }
+  app.innerHTML = `
+    <div class="row"><button class="btn sec" onclick="testHome()">← Zurück</button></div>
+    <h1 style="margin-top:16px">📝 Bereit, ${esc(S.name)}?</h1>
+    <div class="card testcard">
+      <table class="tinfo"><tr><th>Unit</th><td>${esc(I.unit)}</td></tr><tr><th>Stations</th><td>${esc(I.stations)}</td></tr>
+        <tr><th>Niveau</th><td>${I.level}${I.core ? " · # Grundwortschatz" : ""}</td></tr><tr><th>Aufgaben</th><td>${items.length} (${esc(I.types.join(", "))})</td></tr></table>
+      ${other}
+      <ul class="trules"><li>Jede Aufgabe kommt nur einmal. Du kannst nicht zurück und nichts überspringen.</li>
+        <li>Es gibt keine Tipps und kein Vorlesen.</li>
+        <li>Bleib in der App. Wenn du sie verlässt, sieht deine Lehrkraft das.</li>
+        <li>Am Ende zeigst du deiner Lehrkraft einen QR-Code.</li></ul>
+      <div class="row" style="justify-content:flex-end"><button class="btn big" id="tStart">Test beginnen 🚀</button></div>
+    </div>`;
+  $("#tStart").onclick = () => {
+    store.set(TKEY, { code: cfg.code, name: S.name, order: shuffle(items.map((x, i) => i)), ans: [], leaves: 0, start: minutesNow(), t0: Date.now(), done: false });
+    testRun(cfg);
+  };
+}
+function testRun(cfg){
+  TST = { cfg, items: genTest(cfg), att: store.get(TKEY) };
+  testStep();
+}
+function testStep(){
+  const { items, att } = TST, k = att.ans.length, n = att.order.length;
+  if (k >= n) return testFinish();
+  const it = items[att.order[k]];
+  app.innerHTML = `
+    <div class="topbar"><span class="pill">📝 Test</span><div class="progress"><i style="width:${Math.round(k / n * 100)}%"></i></div><span class="score">Aufgabe ${k + 1} von ${n}</span></div>
+    <div class="task testtask">${it.html}
+      ${it.mc ? `<div class="opts">${it.opts.map((o, i) => `<button class="opt" data-i="${i}">${esc(o)}</button>`).join("")}</div>`
+              : `<div style="margin-top:14px"><input class="typein" id="ti" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="Schreibe hier …" enterkeyhint="go"></div>`}
+      <div class="row" style="justify-content:center;margin-top:18px"><button class="btn" id="tNext">${k + 1 === n ? "Test abgeben ✔" : "Weiter →"}</button></div>
+      <p class="muted" id="tWarn" style="text-align:center;min-height:22px"></p></div>`;
+  let pick = null, armed = false;
+  document.querySelectorAll(".testtask .opt").forEach(b => b.onclick = () => {
+    document.querySelectorAll(".testtask .opt").forEach(x => x.classList.remove("sel")); b.classList.add("sel"); pick = it.opts[b.dataset.i];
+  });
+  const next = () => {
+    const a = it.mc ? pick : $("#ti").value.trim();
+    if (!a && !armed){ armed = true; $("#tWarn").textContent = "Noch keine Antwort. Trotzdem weiter? Dann tippe nochmal."; return; }
+    att.ans.push(a || ""); store.set(TKEY, att); testStep();
+  };
+  $("#tNext").onclick = next;
+  if (!it.mc){ const ti = $("#ti"); ti.focus(); ti.onkeydown = e => { if (e.key === "Enter"){ e.preventDefault(); next(); } }; }
+}
+function testFinish(){
+  const { items, att, cfg } = TST;
+  let score = 0; const wrong = [];
+  att.order.forEach((idx, k) => {
+    const it = items[idx], a = att.ans[k], p = testScore(it, a); score += p;
+    if (p < 1) wrong.push({ t: it.t, key: it.key, sol: it.sol, ans: a, p });
+  });
+  const r = { code: cfg.code, name: att.name, score, max: items.length, n: items.length, leaves: att.leaves,
+    mins: Math.max(1, Math.round((Date.now() - (att.t0 || Date.now())) / 60000)), start: att.start, wrong };
+  att.done = true; att.result = r; att.payload = testPayload(r, TSALT); att.showSol = cfg.sol;
+  store.set(TKEY, att); TST = null;
+  testResult();
+}
+function testResult(){
+  const att = store.get(TKEY, null); if (!att || !att.done) return testHome();
+  const r = att.result, pct = Math.round(r.score / r.max * 100);
+  app.innerHTML = `
+    <h1>✔ Test abgegeben</h1>
+    <div class="card result">
+      <p style="font-size:19px;margin:0"><b>${esc(r.name)}</b> · ${r.score.toString().replace(".", ",")} von ${r.max} Punkten</p>
+      <div class="pct">${pct} %</div>
+      <div class="qrbox ${att.payload.length > 450 ? "big" : ""}">${qrSVG(att.payload)}</div>
+      <p><b>Zeige diesen QR-Code deiner Lehrkraft.</b><br><span class="muted">Sie scannt ihn mit ihrem iPad.</span></p>
+      ${r.leaves ? `<p class="note">⚠️ Du hast die App während des Tests ${r.leaves}× verlassen.</p>` : ""}
+      ${att.showSol && r.wrong.length ? `<details class="tsol"><summary>Meine Fehler ansehen (${r.wrong.length})</summary><ul>${r.wrong.map(x =>
+        `<li><b>${esc(x.key)}</b> → ${esc(x.sol)} <span class="muted">(du: ${esc(x.ans || "–")}${x.p ? ", ½ Punkt" : ""})</span></li>`).join("")}</ul></details>` : ""}
+      <div class="row" style="justify-content:center;margin-top:14px"><button class="btn sec" onclick="showQR('📝 Testergebnis', store.get(TKEY).payload, 'Zeige diesen Code deiner Lehrkraft.')">🔍 QR-Code größer</button>
+        <button class="btn" onclick="home()">Fertig</button></div>
+    </div>`;
+}
+/* App verlassen während des Tests? */
+document.addEventListener("visibilitychange", () => {
+  if (!TST) return;
+  if (document.visibilityState === "hidden"){ TST.att.leaves++; store.set(TKEY, TST.att); }
+  else Game.toast("⚠️ Du hast den Test verlassen. Deine Lehrkraft sieht das.");
+});
+
+/* =========================================================
    URKUNDE
    ========================================================= */
 function certificate(){
-  const rows = EXERCISES.map(e => ({ e, r: RESULTS[resKey(e.id)] }));
+  const rows = EXERCISES.filter(e => !e.extra).map(e => ({ e, r: RESULTS[resKey(e.id)] }));
   const doneRows = rows.filter(x => x.r);
   const avg = doneRows.length ? Math.round(doneRows.reduce((a, x) => a + x.r.best, 0) / doneRows.length) : 0;
   const complete = doneRows.length >= 4;
@@ -1714,7 +2371,7 @@ function certificate(){
       <button class="btn teal" id="print" ${doneRows.length && S.name ? "" : "disabled"}>🖨️ Urkunde drucken</button></div>
     ${!S.name ? '<p class="note">✍️ Trage oben rechts deinen Vornamen ein, damit er auf der Urkunde steht.</p>' : ""}
     ${!doneRows.length ? '<p class="note">Du hast für diese Auswahl noch keine Übung gemacht. Übe zuerst – dann bekommst du deine Urkunde!</p>' :
-      !complete ? `<p class="note">Du hast ${doneRows.length} von ${EXERCISES.length} Übungen geschafft. Ab 4 Übungen kannst du den Titel „Word Explorer“ oder „Vocab Champion“ bekommen!</p>` : ""}
+      !complete ? `<p class="note">Du hast ${doneRows.length} von ${rows.length} Übungen geschafft. Ab 4 Übungen kannst du den Titel „Word Explorer“ oder „Vocab Champion“ bekommen!</p>` : ""}
     <div id="printArea">
       <div class="cert">
         <span class="corner" style="left:4%;top:4%">⭐</span><span class="corner" style="right:4%;top:4%">⭐</span>
@@ -1836,7 +2493,8 @@ const nameIn = $("#nameIn");
 nameIn.value = S.name;
 nameIn.oninput = () => { S.name = nameIn.value.trim(); store.set("vq_name", S.name); if ($("#print")) certificate(); else if ($("#unitSel")) home(); };
 
-home();
+home(); renderXP();
+{ const q = new URLSearchParams(location.search).get("test"); if (q) testHome(q); }
 </script>
 </body>
 </html>
